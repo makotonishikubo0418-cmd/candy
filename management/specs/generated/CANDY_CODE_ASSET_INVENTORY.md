@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-11-28T17:49:14+09:00 (reproducible generation baseline)
+> Generated at: 2026-11-30T14:55:37+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 890f46dadf8d20bc5aa72e61ee9ce652e6d6110a
-> State fingerprint: sha256:53e2f51ffc7389ccc12b1086ae2e0680df0ade6603cef120a792b00bf2cb93a0
-> Population: Public PHP files: 329 / assets: 966
+> Commit: 2b45c53215a4021c0be22c90410880ea46994be5
+> State fingerprint: sha256:255d35419b61174626593d33f856a65fb73f6f3a87184bbe8593ccb5fdd0ec7e
+> Population: Public PHP files: 330 / assets: 966
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -248,6 +248,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:candy_dominant_girls | 3 | NONE | OK |
 | blog:course-time | 3 | NONE | OK |
 | blog:daily-pay | 2 | NONE | OK |
+| blog:december-christmas | 4 | NONE | OK |
 | blog:dekasegi-sightseeing | 4 | NONE | OK |
 | blog:dekasegi-steps | 2 | NONE | OK |
 | blog:dormitory | 4 | NONE | OK |
@@ -418,7 +419,6 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 4 | kagoshima-deliveryhealth-blog-december-christmas_1.jpg, kagoshima-deliveryhealth-blog-december-christmas_2.jpg, kagoshima-deliveryhealth-blog-december-christmas_3.jpg, kagoshima-deliveryhealth-blog-december-christmas_4.jpg |
 
 ## Required Same-Content Path Groups
 
