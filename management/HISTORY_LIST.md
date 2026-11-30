@@ -4,6 +4,7 @@ Updated: 2026-11-30
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | まいまい免許更新ブログの作成と公開 | [20261130_CREATE_blog-maimai-license-renewal.md](history/20261130_CREATE_blog-maimai-license-renewal.md) |
 | CREATE | リピート指名ヒント求人ブログの作成と公開 | [20261130_CREATE_blog-repeat-tips.md](history/20261130_CREATE_blog-repeat-tips.md) |
 | CREATE | 美肌女子ブログの作成と公開 | [20261130_CREATE_blog-beautiful-skin.md](history/20261130_CREATE_blog-beautiful-skin.md) |
 | CREATE | 12月事情・クリスマス求人ブログの作成と公開 | [20261130_CREATE_blog-december-christmas.md](history/20261130_CREATE_blog-december-christmas.md) |

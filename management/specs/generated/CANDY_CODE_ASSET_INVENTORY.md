@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-11-30T16:00:40+09:00 (reproducible generation baseline)
+> Generated at: 2026-11-30T16:15:59+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 4bd51562e4c563ebc82006cda1c262b8b3dfc6fc
-> State fingerprint: sha256:af085f700560bcf47e101d8af249c7f34932d1e38785fc3de124f601f661308e
-> Population: Public PHP files: 332 / assets: 975
+> Commit: edd4be4c0180f751122086ccdbfb1a5e9ff4398a
+> State fingerprint: sha256:6f851d6029a24a7282766e119634b71a85592c32dc0aacdd0f3b07d710645e99
+> Population: Public PHP files: 333 / assets: 979
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 853 |
+| .jpg | 857 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 252 |
+| HP/imgHtml/new_202601/blog | 256 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -272,6 +272,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:local-vs-away | 4 | NONE | OK |
 | blog:long-term-employment | 4 | NONE | OK |
 | blog:m-girls | 4 | NONE | OK |
+| blog:maimai-license-renewal | 4 | NONE | OK |
 | blog:maimai-profile | 3 | NONE | OK |
 | blog:making | 2 | NONE | OK |
 | blog:mens-esthe-comparison | 3 | NONE | OK |
