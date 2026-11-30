@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="noindex, nofollow">
+	<title>料金改定の確認用ページ │ キャンディ</title>
+	<meta name="description" content="鹿児島 デリヘル「キャンディ」の料金・システム案内。コース料金やご利用の流れ、交通費・指名料など各種料金をまとめて確認できます。">
+	<meta property="og:title" content="鹿児島 デリヘル　キャンディ │ システム・料金案内">
+	<meta property="og:type" content="article">
+	<link rel="canonical" href="https://www.55810.com/system_new.php">
+	<link rel="icon" href="./favicon.ico" type="image/x-icon">
+	<meta property="og:url" content="https://www.55810.com/system_new.php">
+	<meta property="og:image" content="https://www.55810.com/imgHtml/new_202601/sample.jpg">
+	<meta property="og:description" content="鹿児島 デリヘル「キャンディ」の料金・システム案内。コース料金やご利用の流れ、交通費・指名料など各種料金をまとめて確認できます。">
+	<meta property="og:site_name" content="鹿児島 デリヘル キャンディ">
+	<script>
+		(function () {
+			var preload = document.createElement('link');
+			preload.rel = 'preload';
+			preload.as = 'image';
+
+			if (window.matchMedia('(min-width: 769px)').matches) {
+				preload.href = './imgHtml/pc/system_bg01.webp';
+				preload.type = 'image/webp';
+			} else {
+				preload.href = './imgHtml/s/systemBg01.jpg';
+				preload.type = 'image/jpeg';
+			}
+
+			document.head.appendChild(preload);
+			document.documentElement.classList.add('system-bg-lazy-enabled');
+		})();
+	</script>
+	<link href="./css/default.css" rel="stylesheet" type="text/css">
+	<link href="./css/colorbox.css" rel="stylesheet" type="text/css" />
+	<link href="./css/system.css?v=c094748" rel="stylesheet" type="text/css">
+	<script defer src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+	<script src="./js/amadare_webapp2.4.php"></script>
+	<script defer type="text/javascript" src="./js/common.js?v=4ea93bb"></script>
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@type": "WebPage",
+	  "name": "鹿児島 デリヘル キャンディ システム・料金案内",
+	  "url": "https://www.55810.com/system_new.php",
+	  "description": "コース料金、ご利用の流れ、交通費、指名料をご案内するページ"
+	}
+	</script>
+	<style>
+		#system .manager-course {
+			background: #fff6f8;
+			border-block: 1px solid #edd6df;
+			color: #332b30;
+			font-family: "Yu Mincho", "Hiragino Mincho ProN", "MS PMincho", serif;
+			line-height: 1.55;
+		}
+
+		#system .manager-course__inner {
+			box-sizing: border-box;
+			max-width: 960px;
+			margin-inline: auto;
+			padding: 26px 20px;
+		}
+
+		#system .manager-course h2 {
+			margin: 0;
+			color: #8c3c5a;
+			font-size: clamp(22px, 4vw, 31px);
+			font-weight: 600;
+			line-height: 1.4;
+		}
+
+		#system .manager-course__intro {
+			margin: 6px 0 12px;
+		}
+
+		#system .manager-course__price-line {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 12px;
+			padding: 10px 0 14px;
+			border-block: 1px solid #edd6df;
+		}
+
+		#system .manager-course__duration,
+		#system .manager-course__amount {
+			margin: 0;
+		}
+
+		#system .manager-course__minutes {
+			display: block;
+			font-family: 'exmouth-webfont', "Times New Roman", serif;
+			font-size: clamp(38px, 10vw, 68px);
+			line-height: 1;
+		}
+
+		#system .manager-course__subtitle {
+			display: block;
+			font-size: 0.9rem;
+		}
+
+		#system .manager-course__amount {
+			font-size: clamp(24px, 7vw, 43px);
+			font-variant-numeric: tabular-nums;
+			white-space: nowrap;
+		}
+
+		#system .manager-course__conditions {
+			margin: 12px 0 0;
+			padding-inline-start: 1.25em;
+		}
+
+		#system .manager-course__conditions li {
+			list-style: disc;
+		}
+
+		#system .manager-course__conditions li + li {
+			margin-top: 3px;
+		}
+
+		#system .late-fee__time,
+		#system .late-fee__amount {
+			display: inline-block;
+			white-space: nowrap;
+		}
+
+		@media (min-width: 769px) {
+			#system div.main div.option {
+				height: auto;
+				min-height: 1583px;
+				background-position: center top;
+			}
+		}
+
+		@media (max-width: 768px) {
+			#system .manager-course__inner {
+				padding: 20px;
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<div id="loading" aria-label="読み込み中"></div>
+	<div id="system">
+		<div class="wrap">
+<!-- メニュー START -->
+		<div class="header">
+			<a href="tel:0992266956" class="tel spOnly"><div class="cssSprite headTel vCenter"></div></a>
+			<a href="./" class="cssSprite headLogo" aria-label="鹿児島デリヘルキャンディトップページへ"></a>
+			<div class="headNavi pcOnly" id="headNavi">
+				<div class="cssSprite headLogo2">鹿児島 デリヘル キャンディ メインメニュー</div>
+			</div>
+			<div class="menuBtn spOnly" id="menuOpen" onclick="WAtoggle('-menuOpen,+menuClose,+headMenu');">
+				<div class="cssSprite headMenu vCenter"></div>
+			</div>
+			<div class="menuBtn spOnly is-hidden" id="menuClose" onclick="WAtoggle('-menuClose,-headMenu,+menuOpen');">
+				<div class="cssSprite headMenu vCenter"></div>
+			</div>
+			<ul class="menu pcOnly">
+				<li><a href="./" title="鹿児島デリヘルキャンディトップページ" class="fade">TOP</a></li>
+				<li><a href="./news.php" title="鹿児島デリヘルキャンディからのお知らせ" class="fade">お知らせ</a></li>
+				<li><a href="./girls_list.php" title="鹿児島デリヘルキャンディに在籍している女の子一覧" class="fade">女の子一覧</a></li>
+				<li><a href="./schedule.php" title="鹿児島デリヘルキャンディの本日の出勤情報" class="fade">出勤情報</a></li>
+				<li><a href="./system.php" title="鹿児島デリヘルキャンディの料金・システム情報" class="fade">料金</a></li>
+				<li><a href="./movie.php" title="鹿児島デリヘルキャンディの動画情報" class="fade">動画</a></li>
+				<li><a href="./mypage.php" title="鹿児島デリヘルキャンディ会員専用マイページ" class="fade">マイページ</a></li>
+				<li><a href="https://kyusyu-okinawa.qzin.jp/candy98/?v=official" title="バニラ内キャンディ高収入求人専用サイト" class="fade">求人情報</a></li>
+				<li><a href="https://www.cityheaven.net/kagoshima/A4601/A460102/newcandy/diarylist/?of=y" title="シティヘブンネット内キャンディ写メ日記" target="_blank" rel="noopener noreferrer" class="fade">写メ日記</a></li>
+				<li><a href="https://candykagoshima.blog.fc2.com/" title="鹿児島デリヘルキャンディのSNS" target="_blank" rel="noopener noreferrer" class="fade">SNS</a></li>
+				<li><div class="tel">099.226.6956</div></li>
+			</ul>
+		</div>
+		<ul id="headMenu" class="headMenu spOnly is-hidden">
+			<li><a href="./" class="fade">TOP</a></li>
+				<li><a href="./news.php" title="鹿児島デリヘルキャンディのお知らせ" class="fade">お知らせ</a></li>
+				<li><a href="./girls_list.php" title="鹿児島デリヘルキャンディの在籍一覧" class="fade">女の子一覧</a></li>
+				<li><a href="./schedule.php" title="鹿児島デリヘルキャンディの本日の出勤スケジュール" class="fade">出勤情報</a></li>
+				<li><a href="./system.php" title="鹿児島デリヘルキャンディの料金" class="fade">料金</a></li>
+				<li><a href="./movie.php" title="鹿児島デリヘルキャンディの動画" class="fade">動画</a></li>
+				<li><a href="./mypage.php" title="鹿児島デリヘルキャンディのマイページ" class="fade">マイページ</a></li>
+				<li><a href="https://kyusyu-okinawa.qzin.jp/candy98/?v=official" title="鹿児島デリヘルキャンディのバニラ求人サイト" class="fade">求人情報</a></li>
+				<li><a href="https://www.cityheaven.net/kagoshima/A4601/A460102/newcandy/diarylist/?of=y" target="_blank" rel="noopener noreferrer" class="fade">写メ日記</a></li>
+				<li><a href="https://candykagoshima.blog.fc2.com/" target="_blank" rel="noopener noreferrer" class="fade">SNS</a></li>
+		</ul>
+<!-- メニュー END -->
+			<div class="main">
+			<h1 class="sr-only">鹿児島 デリヘル キャンディ システム・料金案内</h1>
+				<div class="about box clear">
+					<div class="width">
+						<dl class="title">
+							<dt class="main_h2 pcOnly">
+								<h2>System</h2>
+							</dt>
+							<dt>
+								<h2>SYSTEM</h2>
+							</dt>
+							<dd class="bread pcOnly"><a href="./" title="鹿児島の風俗店（デリヘル）キャンディのトップページ" class="fade">TOP</a> > SYSTEM</dd>
+						</dl>
+						<div class="text">
+							<h3>確かなサービスを、わかりやすい料金で。</h3>
+							コース料金や派遣料など、必要な費用を明確にご案内。<br>
+							ご利用前の受付時点で、お支払い総額をお伝えいたします。<br>
+							初めての方にも、安心してご利用いただけます。
+						</div>
+						<div class="service">
+							<h3>～基本接客サービス～</h3>
+							<span class="pcOnly">オールヌード｜キス｜Dキス｜全身リップサービス｜ハンドサービス｜生フェラ｜69｜素股｜口内発射｜添い寝</span>
+							<span class="spOnly">オールヌード・キス・Dキス・全身リップサービス・生フェラ<br>ハンドサービス・69・素股・口内発射・添い寝</span>
+						</div>
+						<dl class="info">
+							<dt class="pcOnly">ご予約・お問い合わせ</dt>
+							<dt class="spOnly">□ご予約・お問い合わせ</dt>
+							<dd><span>099.226.6956</span><br>営業時間：AM9:00～AM6:00<br>
+日曜のみAM2:00まで</dd>
+						</dl>
+						<p class="arrow spOnly"><img src="./imgHtml/s/system_arrow.png" class="nolazy" alt="料金案内の続き" width="68" height="68"></p>
+					</div>
+				</div>
+				<div class="price price01 box clear system-bg-lazy">
+					<div class="width">
+						<h3 class="main_h3 spOnly">System</h3>
+						<div class="sy_time">
+							<p class="sy_big">60</p>
+							<p><span>min</span>60 minutes of the relief for a beginner</p>
+						</div>
+						<dl class="title">
+							<dt>
+								<h3>はじめてでも安心の60分。</h3>
+							</dt>
+							<dd>&nbsp;3600秒の誘惑はあなたを虜にしてしまう。</dd>
+							<dd class="nedan">&yen;15,000</dd>
+						</dl>
+					</div>
+				</div>
+				<div class="price price02 box clear system-bg-lazy">
+					<div class="width">
+						<div class="sy_time">
+							<p class="sy_big">90</p>
+							<p><span>min</span>Comfort of plus 30 minutes</p>
+						</div>
+						<dl class="title">
+							<dt>
+								<h3>プラス30分の快適さ。</h3>
+							</dt>
+							<dd>&nbsp;見つめ合う時間から始めても慌てることない2人の時間。</dd>
+							<dd class="nedan">&yen;22,000</dd>
+						</dl>
+					</div>
+				</div>
+				<div class="price price03 box clear system-bg-lazy">
+					<div class="width">
+						<div class="sy_time">
+							<p class="sy_big">120</p>
+							<p><span>min</span>Density more than time</p>
+						</div>
+						<dl class="title">
+							<dt>
+								<h3>時間以上の濃密さ。</h3>
+							</dt>
+							<dd>あなたの願望はこの時間がすべて叶えます。</dd>
+							<dd class="nedan">&yen;29,000</dd>
+						</dl>
+					</div>
+				</div>
+				<div class="price price04 box clear system-bg-lazy">
+					<div class="width">
+						<div class="sy_time">
+							<p class="sy_big">180</p>
+							<p><span>min</span>The time when all is special</p>
+						</div>
+						<dl class="title">
+							<dt>
+								<h3>すべてが特別な時間。</h3>
+							</dt>
+							<dd>&nbsp;まるで彼氏と彼女、時間を忘れてお楽しみください。</dd>
+							<dd class="nedan">&yen;43,000</dd>
+						</dl>
+					</div>
+				</div>
+				<section class="manager-course" aria-labelledby="manager-course-title">
+					<div class="manager-course__inner">
+						<h2 id="manager-course-title">店長オススメコース</h2>
+						<p class="manager-course__intro">お好みを伺って、スタッフがご案内します。</p>
+						<div class="manager-course__price-line">
+							<p class="manager-course__duration">
+								<span class="manager-course__minutes" aria-hidden="true">60min</span>
+								<span class="sr-only">60分</span>
+								<span class="manager-course__subtitle">指名なしのコース</span>
+							</p>
+							<p class="manager-course__amount">14,000円</p>
+						</div>
+						<ul class="manager-course__conditions">
+							<li>女の子の指名はできません。</li>
+							<li>お好みやご希望はお伝えいただけます。</li>
+							<li>写真・パネルなどで女の子を選ぶ場合は、本コースの対象外となります。</li>
+						</ul>
+					</div>
+				</section>
+				<div class="option box clear system-bg-lazy">
+					<div class="width">
+						<div class="text">
+							<h3>【ご利用内容に応じた別途料金】</h3>
+							<ul>
+								<li>本指名料(リピート指名) … 1,000円</li>
+								<li>ご自宅またはビジホ派遣… 1,000円</li>
+								<li class="late-fee">深夜料金<span class="late-fee__time">（24時以降スタート）</span> <span class="late-fee__amount">＋1,000円</span></li>
+							</ul>
+							<h3>【オプション料金】</h3>
+							<ul>
+								<li>延長３０分 …………… 8,000円</li>
+								<li>パンスト ……………… 1,000円</li>
+								<li>コスプレ ……………… 2,000円</li>
+								<li>ローター ……………… 2,000円</li>
+								<li>電マ・バイブ ……… 各3,000円</li>
+								<li>放尿 …………………… 3,000円</li>
+								<li>オナニー鑑賞 ………… 3,000円</li>
+							</ul>
+							<h3>【その他料金】</h3>
+							<ul>
+								<li>チェンジ ……………… 2,000円</li>
+								<li>キャンセル …………… 5,000円</li>
+								<li style="text-align: left; line-height: 19px;"><span style="font-size: 17px; font-weight: bold; color: red;">【キャンセルポリシー】<br>
+◆対面後のキャンセルは、出張手配および時間枠の確保が完了しているため、キャンセル料5,000円を申し受けます。<br>
+◆本規定はキャストの予約時間確保分および機会損失の補填を目的とするものです。<br>
+◆ご予約成立時点で、本ポリシーに同意いただいたものとして、進めさせていただきます。<br>
+◆円滑な運営とトラブル防止のため、予めご了承のうえご予約をお願いいたします。<br>
+※悪質なキャンセルが確認された場合は、今後のご利用をお断りします。</span></li>
+							</ul>
+
+						</div>
+						<dl class="info">
+							<dt class="pcOnly">～ご予約・お問い合わせ～</dt>
+							<dt class="spOnly">□ご予約・お問い合わせ</dt>
+							<dd><span>099.226.6956</span></dd>
+						</dl>
+						<div class="text otitext pcOnly" style="font-size: 16px; line-height: 23px;">
+							<h3>【ご利用規約】</h3>
+<p>お客様とキャスト、双方の安全なサービス提供のため、以下の規約を定めております。</p>
+<h4 style="font-weight: bold;">■ 利用制限について</h4>
+<p>下記に該当する方のご利用はお断りいたします。</p>
+<ul>
+	<li>&#x3000;・18歳未満の方（高校生を含む）</li>
+	<li>&#x3000;・泥酔状態、薬物使用中、感染症をお持ちの方</li>
+	<li>&#x3000;・暴力団関係者、またはそれに準ずる方</li>
+	<li>&#x3000;・キャストやスタッフに危害・迷惑を及ぼすおそれがあると当店が判断した方</li>
+</ul>
+<h4 style="font-weight: bold;">■ 禁止事項について</h4>
+<ul>
+	<li>&#x3000;・本番行為（性器の挿入行為）および本番交渉</li>
+	<li>&#x3000;・盗撮・盗聴・録音・録画、GPS等による追跡</li>
+	<li>&#x3000;・個人情報の聞き出し、私的な交際・デートへの勧誘</li>
+	<li>&#x3000;・店を介さない連絡・面会、引き抜き・スカウト行為</li>
+	<li>&#x3000;・掲示板やSNS等での誹謗中傷、その内容をキャストへ伝える行為</li>
+	<li>&#x3000;・過度な電話・メッセージ等による業務妨害</li>
+</ul>
+<h4 style="font-weight: bold;">■ キャンセルおよび違反時の対応</h4>
+<ul>
+	<li>&#x3000;・本番目的のご利用や交渉後のキャンセルには、60分の基本プレイ料金をご請求いたします</li>
+	<li>&#x3000;・無断・悪質なキャンセルが続いた場合、以後のご予約をお断りすることがあります</li>
+	<li>&#x3000;・規約違反には、利用停止、警察への通報または法的措置を行うことがあります</li>
+</ul>
+<p>規約違反により生じた損害について、当店は責任を負いません。</p>
+<p>※上記規約に同意いただける方のみご利用ください。</p>
+<p>無店舗型性風俗特殊営業届出確認書番号：96200210004</p>
+						</div>
+						<div class="text trtext spOnly" style="font-size: 14px; line-height: 21px;">
+							<h3>【ご利用規約】</h3>
+<p>お客様とキャスト、双方の安全なサービス提供のため、以下の規約を定めております。</p>
+<h4 style="font-weight: bold;">■ 利用制限について</h4>
+<p>下記に該当する方のご利用はお断りいたします。</p>
+<ul>
+	<li>・18歳未満の方（高校生を含む）</li>
+	<li>・泥酔状態、薬物使用中、感染症をお持ちの方</li>
+	<li>・暴力団関係者、またはそれに準ずる方</li>
+	<li>・キャストやスタッフに危害・迷惑を及ぼすおそれがあると当店が判断した方</li>
+</ul>
+<h4 style="font-weight: bold;">■ 禁止事項について</h4>
+<ul>
+	<li>・本番行為（性器の挿入行為）および本番交渉</li>
+	<li>・盗撮・盗聴・録音・録画、GPS等による追跡</li>
+	<li>・個人情報の聞き出し、私的な交際・デートへの勧誘</li>
+	<li>・店を介さない連絡・面会、引き抜き・スカウト行為</li>
+	<li>・掲示板やSNS等での誹謗中傷、その内容をキャストへ伝える行為</li>
+	<li>・過度な電話・メッセージ等による業務妨害</li>
+</ul>
+<h4 style="font-weight: bold;">■ キャンセルおよび違反時の対応</h4>
+<ul>
+	<li>・本番目的のご利用や交渉後のキャンセルには、60分の基本プレイ料金をご請求いたします</li>
+	<li>・無断・悪質なキャンセルが続いた場合、以後のご予約をお断りすることがあります</li>
+	<li>・規約違反には、利用停止、警察への通報または法的措置を行うことがあります</li>
+</ul>
+<p>規約違反により生じた損害について、当店は責任を負いません。</p>
+<p>※上記規約に同意いただける方のみご利用ください。</p>
+<p>無店舗型性風俗特殊営業届出確認書番号：96200210004</p><br>
+<p></p>
+						</div>
+					</div>
+				</div>
+				<div class="kagoderi spOnly system-bg-lazy">
+					<a href="http://kd-g.org/" class="more">詳しく見る</a>
+					<a href="http://kd-g.org/login.html" class="login">→ログイン</a>
+				</div>
+				<div class="hotel box clear">
+					<div class="width">
+						<dl class="title">
+							<dt>
+								<h3>TICKET</h3>
+							</dt>
+							<dt class="pcOnly">鹿児島 デリヘル キャンディでは、ホテル割引券をご用意致しております。</dt>
+							<dt class="spOnly">鹿児島デリヘル キャンディでは<br>ホテル割引券をご用意致しております。</dt>
+							<dd class="pcOnly">お客様によりお得にご利用頂くためにホテル割引チケットをお持ちします。<br>必ず受付の際にお申しつけください。コンパニオンがお持ちします。</dd>
+							<dd class="spOnly">お客様によりお得にご利用頂くために<br>ホテル割引チケットをお持ちします。<br>必ず受付の際にお申しつけください。<br>コンパニオンがお持ちします。</dd>
+						</dl>
+						<p><a href="./system.php">ホテル割引券の詳細は料金案内へ</a></p>
+						<br class="clear">
+					</div>
+				</div>
+			</div>
+<!-- フッター START -->
+	  <div class="footer">
+		  <div class="cssSprite footLogo" aria-label="鹿児島のデリヘルキャンディ ロゴ">
+				<span class="sr-only">鹿児島のデリヘルキャンディ</span>
+		  </div>
+			<nav aria-label="フッターメニュー">
+				<ul class="menu pcOnly">
+					<li><a href="./" title="鹿児島デリヘルキャンディトップページ" class="fade">TOP</a></li>
+					<li><a href="./news.php" title="鹿児島デリヘルキャンディからのお知らせ" class="fade">お知らせ</a></li>
+					<li><a href="./girls_list.php" title="鹿児島デリヘルキャンディに在籍している女の子一覧" class="fade">女の子一覧</a></li>
+					<li><a href="./schedule.php" title="鹿児島デリヘルキャンディの本日の出勤情報" class="fade">出勤情報</a></li>
+					<li><a href="./system.php" title="鹿児島デリヘルキャンディの料金・システム情報" class="fade">料金</a></li>
+					<li><a href="./movie.php" title="鹿児島デリヘルキャンディの動画情報" class="fade">動画</a></li>
+					<li><a href="./mypage.php" title="鹿児島デリヘルキャンディ会員専用マイページ" class="fade">マイページ</a></li>
+					<li><a href="https://kyusyu-okinawa.qzin.jp/candy98/?v=official" title="バニラ内キャンディ高収入求人専用サイト" class="fade">求人情報</a></li>
+					<li><a href="https://www.cityheaven.net/kagoshima/A4601/A460102/newcandy/diarylist/?of=y" title="シティヘブンネット内キャンディ写メ日記" target="_blank" rel="noopener noreferrer" class="fade">写メ日記</a></li>
+					<li><a href="https://candykagoshima.blog.fc2.com/" title="鹿児島デリヘルキャンディのSNS" target="_blank" rel="noopener noreferrer" class="fade">SNS</a></li>
+				</ul>
+			</nav>
+			<dl class="info pcOnly">
+				<dt>099.226.6956</dt>
+				<dd>OPEN FROM <span>9:00 am - 6:00 am</span></dd>
+			</dl>
+			<dl class="info spOnly">
+				<dt>OPEN FROM</dt>
+				<dd>9:00 am - 6:00 am</dd>
+			</dl>
+			<a href="tel:0992266956" class="tel spOnly">
+				<div class="cssSprite footTel vCenter spOnly"></div>099.226.6956
+			</a>
+			<div class="copy">COPYRIGHT (C) 2025 Candy All RIGHTS RESERVED.</div>
+		</div>
+<!-- フッター END -->
+		</div>
+	</div>
+	<script>
+		(function () {
+			var root = document.documentElement;
+			var targets = document.querySelectorAll('#system .system-bg-lazy');
+
+			if (!('IntersectionObserver' in window)) {
+				root.classList.remove('system-bg-lazy-enabled');
+				return;
+			}
+
+			var started = false;
+
+			function startObserver() {
+				if (started) {
+					return;
+				}
+
+				started = true;
+
+				try {
+					var observer = new IntersectionObserver(function (entries) {
+						for (var i = 0; i < entries.length; i++) {
+							if (!entries[i].isIntersecting) {
+								continue;
+							}
+
+							entries[i].target.classList.add('system-bg-loaded');
+							observer.unobserve(entries[i].target);
+						}
+					}, {
+						rootMargin: '200px 0px',
+						threshold: 0.01
+					});
+
+					for (var i = 0; i < targets.length; i++) {
+						observer.observe(targets[i]);
+					}
+				} catch (error) {
+					root.classList.remove('system-bg-lazy-enabled');
+				}
+			}
+
+			if (window.pageYOffset > 0) {
+				startObserver();
+			} else {
+				window.addEventListener('scroll', startObserver, {
+					once: true,
+					passive: true
+				});
+			}
+		})();
+	</script>
+	<script defer type="text/javascript" src="./js/amadareAccess.1.0.js"></script>
+</body>
+
+</html>
