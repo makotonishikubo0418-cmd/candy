@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-11-28T17:25:57+09:00 (reproducible generation baseline)
+> Generated at: 2026-11-28T17:49:14+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: d54a24a1fd5f5c4db9a62df7332a6267cd7245c4
-> State fingerprint: sha256:445263fb4faebf2e75818144013637746af01b991b3fec8d5da520fa76651530
-> Population: Public PHP files: 328 / assets: 962
+> Commit: 890f46dadf8d20bc5aa72e61ee9ce652e6d6110a
+> State fingerprint: sha256:53e2f51ffc7389ccc12b1086ae2e0680df0ade6603cef120a792b00bf2cb93a0
+> Population: Public PHP files: 329 / assets: 966
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 840 |
+| .jpg | 844 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 239 |
+| HP/imgHtml/new_202601/blog | 243 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -288,6 +288,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:pocchari-recruit | 3 | NONE | OK |
 | blog:poccharigirl | 7 | NONE | OK |
 | blog:premiumqueen | 4 | NONE | OK |
+| blog:price-comparison | 3 | NONE | OK |
 | blog:privacy-measures | 2 | NONE | OK |
 | blog:private-waiting-room | 3 | NONE | OK |
 | blog:retort-curry | 3 | NONE | OK |
@@ -417,7 +418,7 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 3 | kagoshima-deliveryhealth-blog-price-comparison_1.jpg, kagoshima-deliveryhealth-blog-price-comparison_2.jpg, kagoshima-deliveryhealth-blog-price-comparison_3.jpg |
+| HP/imgHtml/new_202601/blog | 4 | kagoshima-deliveryhealth-blog-december-christmas_1.jpg, kagoshima-deliveryhealth-blog-december-christmas_2.jpg, kagoshima-deliveryhealth-blog-december-christmas_3.jpg, kagoshima-deliveryhealth-blog-december-christmas_4.jpg |
 
 ## Required Same-Content Path Groups
 
