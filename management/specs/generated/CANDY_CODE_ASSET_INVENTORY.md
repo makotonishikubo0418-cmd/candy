@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-11-30T15:23:41+09:00 (reproducible generation baseline)
+> Generated at: 2026-11-30T16:00:40+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: c0373f2e2e489414e01781fbbb992e497e0f7534
-> State fingerprint: sha256:936a04d5f178eb5901a5c02a54a9d22b9c3f8b6872b7b53e69efa7b6af22e3ca
-> Population: Public PHP files: 331 / assets: 975
+> Commit: 4bd51562e4c563ebc82006cda1c262b8b3dfc6fc
+> State fingerprint: sha256:af085f700560bcf47e101d8af249c7f34932d1e38785fc3de124f601f661308e
+> Population: Public PHP files: 332 / assets: 975
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -293,6 +293,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:price-comparison | 3 | NONE | OK |
 | blog:privacy-measures | 2 | NONE | OK |
 | blog:private-waiting-room | 3 | NONE | OK |
+| blog:repeat-tips | 4 | NONE | OK |
 | blog:retort-curry | 3 | NONE | OK |
 | blog:return-to-work | 4 | NONE | OK |
 | blog:review-rating | 3 | NONE | OK |
@@ -420,7 +421,6 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 4 | kagoshima-deliveryhealth-blog-repeat-tips_1.jpg, kagoshima-deliveryhealth-blog-repeat-tips_2.jpg, kagoshima-deliveryhealth-blog-repeat-tips_3.jpg, kagoshima-deliveryhealth-blog-repeat-tips_4.jpg |
 
 ## Required Same-Content Path Groups
 
