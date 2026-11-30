@@ -4,6 +4,7 @@ Updated: 2026-11-30
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 美肌女子ブログの作成と公開 | [20261130_CREATE_blog-beautiful-skin.md](history/20261130_CREATE_blog-beautiful-skin.md) |
 | CREATE | 12月事情・クリスマス求人ブログの作成と公開 | [20261130_CREATE_blog-december-christmas.md](history/20261130_CREATE_blog-december-christmas.md) |
 | CREATE | 料金相場ブログの作成と公開 | [20261130_CREATE_blog-price-comparison.md](history/20261130_CREATE_blog-price-comparison.md) |
 | CREATE | 長く在籍・居心地の良さ求人ブログの作成と公開 | [20261128_CREATE_blog-long-term-employment.md](history/20261128_CREATE_blog-long-term-employment.md) |
