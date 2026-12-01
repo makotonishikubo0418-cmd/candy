@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-01T16:23:40+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-01T16:48:36+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 595bd9a78ae17209dffce8a6173b033c03871b3c
-> State fingerprint: sha256:486a6be0c6c8cf60e2159b8f78cb440148c17764dc89550599f68b683f3c1aa8
-> Population: Public PHP files: 335 / assets: 997
+> Commit: 3b12e65a7229ffb6567c81ba0ae257162b515795
+> State fingerprint: sha256:332a7e795b7cd14a10771802aa0e76a438973e9ff0b6b1079f3bac76a8642a2b
+> Population: Public PHP files: 336 / assets: 997
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -246,6 +246,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:bijiri-girls | 5 | NONE | OK |
 | blog:bikyaku-girls | 5 | NONE | OK |
 | blog:black-long-hair | 5 | NONE | OK |
+| blog:blowjob-review | 5 | NONE | OK |
 | blog:candy_dominant_girls | 3 | NONE | OK |
 | blog:course-time | 3 | NONE | OK |
 | blog:daily-pay | 2 | NONE | OK |
@@ -424,7 +425,7 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 9 | kagoshima-deliveryhealth-blog-blowjob-review_1.jpg, kagoshima-deliveryhealth-blog-blowjob-review_2.jpg, kagoshima-deliveryhealth-blog-blowjob-review_3.jpg, kagoshima-deliveryhealth-blog-blowjob-review_4.jpg, kagoshima-deliveryhealth-blog-blowjob-review_5.jpg |
+| HP/imgHtml/new_202601/blog | 4 | kagoshima-deliveryhealth-blog-telling-friends_1.jpg, kagoshima-deliveryhealth-blog-telling-friends_2.jpg, kagoshima-deliveryhealth-blog-telling-friends_3.jpg, kagoshima-deliveryhealth-blog-telling-friends_4.jpg |
 
 ## Required Same-Content Path Groups
 
