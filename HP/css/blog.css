@@ -3304,6 +3304,64 @@
 	white-space: nowrap;
 }
 
+
+/* 01-xx. ティールグリーン：deep-pinkの基本レイアウトに重ねる配色（基準 #548C88） */
+.blog-page:where(.blog-theme-teal-green) {
+	--blog-accent: #548C88;
+	--blog-accent-dark: #426F6C;
+	--blog-accent-deep: #2C4A48;
+	--blog-pale: #F1F6F6;
+	--blog-surface-soft: #F7FBFA;
+	--blog-border: rgba(84, 140, 136, 0.22);
+	--blog-shadow-sm: 0 10px 30px rgba(44, 74, 72, 0.07);
+	--blog-shadow-md: 0 18px 48px rgba(44, 74, 72, 0.12);
+	--blog-hero-background: #243836;
+	--blog-toc-background: linear-gradient(145deg, #F1F6F6 0%, #fff 76%);
+	--blog-heading-bar-background: var(--blog-accent);
+	--blog-callout-background: linear-gradient(135deg, #F1F6F6, #fff);
+	--blog-callout-bar-background: var(--blog-accent);
+	--blog-checklist-border: rgba(44, 74, 72, 0.08);
+	--blog-checklist-dot-shadow: 0 0 0 5px rgba(84, 140, 136, 0.1);
+	--blog-card-background: linear-gradient(180deg, #fff 0%, #fff 72%, #F7FBFA 100%);
+	--blog-card-bar-background: linear-gradient(90deg, var(--blog-accent), #A4CBC8);
+	--blog-card-text: #3E5553;
+	--blog-photo-shadow: 0 20px 50px rgba(44, 74, 72, 0.15);
+	--blog-caption-text: #3E5553;
+	--blog-caption-shadow: 0 14px 32px rgba(44, 74, 72, 0.1);
+	--blog-cta-background: linear-gradient(135deg, #2C4A48 0%, #426F6C 100%);
+	--blog-cta-shadow: 0 20px 48px rgba(44, 74, 72, 0.2);
+	--blog-cta-decoration-background: radial-gradient(circle, rgba(84, 140, 136, 0.28), rgba(84, 140, 136, 0));
+	--blog-cta-eyebrow: #D5EBE9;
+	--blog-primary-background: linear-gradient(135deg, #548C88, #426F6C);
+	--blog-primary-shadow: 0 10px 24px rgba(44, 74, 72, 0.25);
+	--blog-primary-hover-background: linear-gradient(135deg, #66A39F, #365C59);
+	--blog-related-border: rgba(84, 140, 136, 0.18);
+	--blog-related-link-border: rgba(84, 140, 136, 0.18);
+}
+
+.blog-page:where(.blog-theme-teal-green) .bt-pk-xl {
+	background: var(--blog-primary-background);
+}
+
+.blog-page:where(.blog-theme-teal-green) .bt-pk-xl:hover {
+	background: var(--blog-primary-hover-background);
+}
+
+.blog-page:where(.blog-theme-teal-green) .faq-question:hover,
+.blog-page:where(.blog-theme-teal-green) .faq-item.active .faq-question {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-teal-green) .blog-section strong,
+.blog-page:where(.blog-theme-teal-green) .blog-lead strong {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-teal-green) .blog-nowrap {
+	white-space: nowrap;
+}
+
+
 /* 02. 記事全体の基本設定 */
 
 .blog-page {

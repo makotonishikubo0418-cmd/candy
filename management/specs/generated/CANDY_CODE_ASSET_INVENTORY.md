@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-01T17:01:30+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-01T17:10:10+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 86f439d73a4ed6970dbb881201b086277a77d631
-> State fingerprint: sha256:dcb890945f8804dc15671e8721ec1f271c630004af6ef9b2475aa00fc7f9fd09
-> Population: Public PHP files: 336 / assets: 997
+> Commit: e800585e95fe2aa1690c10a3703836bfa6882124
+> State fingerprint: sha256:1aec120b0e6ca85c87e1f9c42562ff7f3d6e418b77d9a97fde9bf84fa2c3c102
+> Population: Public PHP files: 337 / assets: 997
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -313,6 +313,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:static-electricity | 3 | NONE | OK |
 | blog:sudden-ideas | 2 | NONE | OK |
 | blog:tallbeautygirl | 7 | NONE | OK |
+| blog:telling-friends | 4 | NONE | OK |
 | blog:tokyo-souvenir | 3 | NONE | OK |
 | blog:transferfromanothershop | 3 | NONE | OK |
 | blog:trial-entry | 3 | NONE | OK |
@@ -425,7 +426,6 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 4 | kagoshima-deliveryhealth-blog-telling-friends_1.jpg, kagoshima-deliveryhealth-blog-telling-friends_2.jpg, kagoshima-deliveryhealth-blog-telling-friends_3.jpg, kagoshima-deliveryhealth-blog-telling-friends_4.jpg |
 
 ## Required Same-Content Path Groups
 
