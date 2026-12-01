@@ -57,6 +57,99 @@
 	  "description": "コース料金、ご利用の流れ、交通費、指名料をご案内するページ"
 	}
 	</script>
+	<style>
+		#system .manager-course {
+			background: #fff6f8;
+			border-block: 1px solid #edd6df;
+			color: #332b30;
+			font-family: "Yu Mincho", "Hiragino Mincho ProN", "MS PMincho", serif;
+			line-height: 1.55;
+		}
+
+		#system .manager-course__inner {
+			box-sizing: border-box;
+			max-width: 960px;
+			margin-inline: auto;
+			padding: 26px 20px;
+		}
+
+		#system .manager-course h2 {
+			margin: 0;
+			color: #8c3c5a;
+			font-size: clamp(22px, 4vw, 31px);
+			font-weight: 600;
+			line-height: 1.4;
+		}
+
+		#system .manager-course__intro {
+			margin: 6px 0 12px;
+		}
+
+		#system .manager-course__price-line {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 12px;
+			padding: 10px 0 14px;
+			border-block: 1px solid #edd6df;
+		}
+
+		#system .manager-course__duration,
+		#system .manager-course__amount {
+			margin: 0;
+		}
+
+		#system .manager-course__minutes {
+			display: block;
+			font-family: 'exmouth-webfont', "Times New Roman", serif;
+			font-size: clamp(38px, 10vw, 68px);
+			line-height: 1;
+		}
+
+		#system .manager-course__subtitle {
+			display: block;
+			font-size: 0.9rem;
+		}
+
+		#system .manager-course__amount {
+			font-size: clamp(24px, 7vw, 43px);
+			font-variant-numeric: tabular-nums;
+			white-space: nowrap;
+		}
+
+		#system .manager-course__conditions {
+			margin: 12px 0 0;
+			padding-inline-start: 1.25em;
+		}
+
+		#system .manager-course__conditions li {
+			list-style: disc;
+		}
+
+		#system .manager-course__conditions li + li {
+			margin-top: 3px;
+		}
+
+		#system .late-fee__time,
+		#system .late-fee__amount {
+			display: inline-block;
+			white-space: nowrap;
+		}
+
+		@media (min-width: 769px) {
+			#system div.main div.option {
+				height: auto;
+				min-height: 1583px;
+				background-position: center top;
+			}
+		}
+
+		@media (max-width: 768px) {
+			#system .manager-course__inner {
+				padding: 20px;
+			}
+		}
+	</style>
 </head>
 
 <body>
@@ -148,7 +241,7 @@
 								<h3>はじめてでも安心の60分。</h3>
 							</dt>
 							<dd>&nbsp;3600秒の誘惑はあなたを虜にしてしまう。</dd>
-							<dd class="nedan">&yen;14,000</dd>
+							<dd class="nedan">&yen;15,000</dd>
 						</dl>
 					</div>
 				</div>
@@ -163,7 +256,7 @@
 								<h3>プラス30分の快適さ。</h3>
 							</dt>
 							<dd>&nbsp;見つめ合う時間から始めても慌てることない2人の時間。</dd>
-							<dd class="nedan">&yen;21,000</dd>
+							<dd class="nedan">&yen;22,000</dd>
 						</dl>
 					</div>
 				</div>
@@ -178,7 +271,7 @@
 								<h3>時間以上の濃密さ。</h3>
 							</dt>
 							<dd>あなたの願望はこの時間がすべて叶えます。</dd>
-							<dd class="nedan">&yen;28,000</dd>
+							<dd class="nedan">&yen;29,000</dd>
 						</dl>
 					</div>
 				</div>
@@ -193,10 +286,29 @@
 								<h3>すべてが特別な時間。</h3>
 							</dt>
 							<dd>&nbsp;まるで彼氏と彼女、時間を忘れてお楽しみください。</dd>
-							<dd class="nedan">&yen;42,000</dd>
+							<dd class="nedan">&yen;43,000</dd>
 						</dl>
 					</div>
 				</div>
+				<section class="manager-course" aria-labelledby="manager-course-title">
+					<div class="manager-course__inner">
+						<h2 id="manager-course-title">店長オススメコース</h2>
+						<p class="manager-course__intro">お好みを伺って、スタッフがご案内します。</p>
+						<div class="manager-course__price-line">
+							<p class="manager-course__duration">
+								<span class="manager-course__minutes" aria-hidden="true">60min</span>
+								<span class="sr-only">60分</span>
+								<span class="manager-course__subtitle">指名なしのコース</span>
+							</p>
+							<p class="manager-course__amount">14,000円</p>
+						</div>
+						<ul class="manager-course__conditions">
+							<li>女の子の指名はできません。</li>
+							<li>お好みやご希望はお伝えいただけます。</li>
+							<li>写真・パネルなどで女の子を選ぶ場合は、本コースの対象外となります。</li>
+						</ul>
+					</div>
+				</section>
 				<div class="option box clear system-bg-lazy">
 					<div class="width">
 						<div class="text">
@@ -204,6 +316,7 @@
 							<ul>
 								<li>本指名料(リピート指名) … 1,000円</li>
 								<li>ご自宅またはビジホ派遣… 1,000円</li>
+								<li class="late-fee">深夜料金<span class="late-fee__time">（24時以降スタート）</span> <span class="late-fee__amount">＋1,000円</span></li>
 							</ul>
 							<h3>【オプション料金】</h3>
 							<ul>
