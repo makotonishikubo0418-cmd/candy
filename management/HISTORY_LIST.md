@@ -4,6 +4,7 @@ Updated: 2026-12-01
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | blowjob-reviewブログ導入文の一文修正と本番反映 | [20261201_MODIFY_blog-blowjob-review-lead.md](history/20261201_MODIFY_blog-blowjob-review-lead.md) |
 | CREATE | 口コミフェラ褒め女の子ブログの作成と公開 | [20261201_CREATE_blog-blowjob-review.md](history/20261201_CREATE_blog-blowjob-review.md) |
 | CREATE | プロフィール写真ブログの作成と公開 | [20261201_CREATE_blog-profile-photo.md](history/20261201_CREATE_blog-profile-photo.md) |
 | CREATE | ムチムチ女子厳選4人ブログの作成と公開 | [20261201_CREATE_blog-muchimuchigirl.md](history/20261201_CREATE_blog-muchimuchigirl.md) |
