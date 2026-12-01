@@ -9,20 +9,20 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_SEO_STATUS.tsv` and `../CANDY_SEO_SPEC.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-11-30T16:15:59+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-01T13:11:41+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: edd4be4c0180f751122086ccdbfb1a5e9ff4398a
-> State fingerprint: sha256:6f851d6029a24a7282766e119634b71a85592c32dc0aacdd0f3b07d710645e99
-> Population: Pages: 333
+> Commit: bd855b94691460d9a97a6a58184daa6531f73ad3
+> State fingerprint: sha256:daff1bc885d45ad0275b070d728702fcccc4b000258e3751cf19fd599b4ad407
+> Population: Pages: 334
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
-> Result: OK=327 / ISSUE=6 / UNVERIFIED=0
+> Result: OK=328 / ISSUE=6 / UNVERIFIED=0
 > Unverified scope: Production HTTP, search-engine index state, redirects, and database-generated HTML
 
 The complete per-page SEO population is in [CANDY_SEO_STATUS.tsv](CANDY_SEO_STATUS.tsv). Detected issues are not corrected automatically.
 
 | result | pages |
 |---|---:|
-| OK | 327 |
+| OK | 328 |
 | ISSUE | 6 |
 | UNVERIFIED | 0 |
 

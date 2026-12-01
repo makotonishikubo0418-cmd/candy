@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-11-30
+Updated: 2026-12-01
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | ムチムチ女子厳選4人ブログの作成と公開 | [20261201_CREATE_blog-muchimuchigirl.md](history/20261201_CREATE_blog-muchimuchigirl.md) |
 | CREATE | まいまい免許更新ブログの作成と公開 | [20261130_CREATE_blog-maimai-license-renewal.md](history/20261130_CREATE_blog-maimai-license-renewal.md) |
 | CREATE | リピート指名ヒント求人ブログの作成と公開 | [20261130_CREATE_blog-repeat-tips.md](history/20261130_CREATE_blog-repeat-tips.md) |
 | CREATE | 美肌女子ブログの作成と公開 | [20261130_CREATE_blog-beautiful-skin.md](history/20261130_CREATE_blog-beautiful-skin.md) |
