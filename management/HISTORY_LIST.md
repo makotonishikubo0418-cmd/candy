@@ -4,6 +4,7 @@ Updated: 2026-12-02
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 体型と魅力・求人ブログの作成と公開 | [20261202_CREATE_blog-body-type.md](history/20261202_CREATE_blog-body-type.md) |
 | CREATE | コスプレ衣装ブログの作成と公開 | [20261202_CREATE_blog-cosplay.md](history/20261202_CREATE_blog-cosplay.md) |
 | CREATE | 友達に内緒・求人ブログの作成と公開 | [20261201_CREATE_blog-telling-friends.md](history/20261201_CREATE_blog-telling-friends.md) |
 | MODIFY | blowjob-reviewブログ導入文の一文修正と本番反映 | [20261201_MODIFY_blog-blowjob-review-lead.md](history/20261201_MODIFY_blog-blowjob-review-lead.md) |

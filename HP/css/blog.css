@@ -3418,6 +3418,62 @@
 	white-space: nowrap;
 }
 
+/* 01-xx. くすみラベンダー：deep-pinkの基本レイアウトに重ねる配色（基準 #A58BC5） */
+.blog-page:where(.blog-theme-muted-lavender) {
+	--blog-accent: #A58BC5;
+	--blog-accent-dark: #7B6199;
+	--blog-accent-deep: #50416A;
+	--blog-pale: #F8F5FC;
+	--blog-surface-soft: #FBF9FD;
+	--blog-border: rgba(165, 139, 197, 0.24);
+	--blog-shadow-sm: 0 10px 30px rgba(80, 65, 106, 0.07);
+	--blog-shadow-md: 0 18px 48px rgba(80, 65, 106, 0.12);
+	--blog-hero-background: #342C40;
+	--blog-toc-background: linear-gradient(145deg, #F8F5FC 0%, #fff 76%);
+	--blog-heading-bar-background: var(--blog-accent);
+	--blog-callout-background: linear-gradient(135deg, #F8F5FC, #fff);
+	--blog-callout-bar-background: var(--blog-accent);
+	--blog-checklist-border: rgba(80, 65, 106, 0.08);
+	--blog-checklist-dot-shadow: 0 0 0 5px rgba(165, 139, 197, 0.12);
+	--blog-card-background: linear-gradient(180deg, #fff 0%, #fff 72%, #FBF9FD 100%);
+	--blog-card-bar-background: linear-gradient(90deg, var(--blog-accent), #D3C5E6);
+	--blog-card-text: #4F465E;
+	--blog-photo-shadow: 0 20px 50px rgba(80, 65, 106, 0.15);
+	--blog-caption-text: #4F465E;
+	--blog-caption-shadow: 0 14px 32px rgba(80, 65, 106, 0.1);
+	--blog-cta-background: linear-gradient(135deg, #463A59 0%, #7B6199 100%);
+	--blog-cta-shadow: 0 20px 48px rgba(80, 65, 106, 0.2);
+	--blog-cta-decoration-background: radial-gradient(circle, rgba(165, 139, 197, 0.3), rgba(165, 139, 197, 0));
+	--blog-cta-eyebrow: #E9DFF5;
+	--blog-primary-background: linear-gradient(135deg, #A58BC5, #7B6199);
+	--blog-primary-shadow: 0 10px 24px rgba(80, 65, 106, 0.25);
+	--blog-primary-hover-background: linear-gradient(135deg, #B39CD0, #6A5287);
+	--blog-related-border: rgba(165, 139, 197, 0.2);
+	--blog-related-link-border: rgba(165, 139, 197, 0.2);
+}
+
+.blog-page:where(.blog-theme-muted-lavender) .bt-pk-xl {
+	background: var(--blog-primary-background);
+}
+
+.blog-page:where(.blog-theme-muted-lavender) .bt-pk-xl:hover {
+	background: var(--blog-primary-hover-background);
+}
+
+.blog-page:where(.blog-theme-muted-lavender) .faq-question:hover,
+.blog-page:where(.blog-theme-muted-lavender) .faq-item.active .faq-question {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-muted-lavender) .blog-section strong,
+.blog-page:where(.blog-theme-muted-lavender) .blog-lead strong {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-muted-lavender) .blog-nowrap {
+	white-space: nowrap;
+}
+
 /* 02. 記事全体の基本設定 */
 
 .blog-page {
