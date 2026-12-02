@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-02T17:25:01+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-02T17:48:49+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 5129c9dddc6e4c5b5961d85e7773932d34a03bef
-> State fingerprint: sha256:6cdfbad7eacb5a1d0f5e098d5ec46174962e63347981f0e4e8fd3296aa27f677
-> Population: Public PHP files: 339 / assets: 1013
+> Commit: 22089a8a4ba51bc3c563123a796dbb58b6b58e74
+> State fingerprint: sha256:97e34c51ed3d5efa81e1b190682d70d5f0cc28a35bb34c2355311c45412107bf
+> Population: Public PHP files: 340 / assets: 1013
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -312,6 +312,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:short-time-job | 2 | NONE | OK |
 | blog:shy | 2 | NONE | OK |
 | blog:slendergirl | 7 | NONE | OK |
+| blog:smile | 3 | NONE | OK |
 | blog:static-electricity | 3 | NONE | OK |
 | blog:sudden-ideas | 2 | NONE | OK |
 | blog:tallbeautygirl | 7 | NONE | OK |
@@ -428,7 +429,6 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 3 | kagoshima-deliveryhealth-blog-smile_1.jpg, kagoshima-deliveryhealth-blog-smile_2.jpg, kagoshima-deliveryhealth-blog-smile_3.jpg |
 
 ## Required Same-Content Path Groups
 
