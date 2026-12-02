@@ -9,13 +9,13 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: Category queue/classification documents and the three TSV children listed below
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-01T17:10:10+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-01T17:41:51+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: e800585e95fe2aa1690c10a3703836bfa6882124
-> State fingerprint: sha256:1aec120b0e6ca85c87e1f9c42562ff7f3d6e418b77d9a97fde9bf84fa2c3c102
-> Population: Unique candidates: 239 / Text records: 239
+> Commit: 5dbd5d7fd350a0eb86ca0287baea9f372848189d
+> State fingerprint: sha256:65334ae48d28d94e05488beaa09caeff9d8443c469934e845148b24ec0255af3
+> Population: Unique candidates: 240 / Text records: 240
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
-> Result: READY=5 / BLOCKED=8 / EXISTING=226 / CONFLICT=0
+> Result: READY=5 / BLOCKED=8 / EXISTING=227 / CONFLICT=0
 > Unverified scope: Text accuracy, Git tracking, and the owner's publication decision
 
 This Markdown parent owns cross-category scope and summary. Complete candidate rows are split by data class, not arbitrary parts:
@@ -23,12 +23,12 @@ This Markdown parent owns cross-category scope and summary. Complete candidate r
 | category | candidates | detail child |
 |---|---:|---|
 | area | 158 | [CANDY_UPCOMING_AREA_PAGES.tsv](CANDY_UPCOMING_AREA_PAGES.tsv) |
-| blog | 9 | [CANDY_UPCOMING_BLOG_PAGES.tsv](CANDY_UPCOMING_BLOG_PAGES.tsv) |
+| blog | 10 | [CANDY_UPCOMING_BLOG_PAGES.tsv](CANDY_UPCOMING_BLOG_PAGES.tsv) |
 | hotel | 72 | [CANDY_UPCOMING_HOTEL_PAGES.tsv](CANDY_UPCOMING_HOTEL_PAGES.tsv) |
 
 | gate | candidates |
 |---|---:|
 | READY | 5 |
 | BLOCKED | 8 |
-| EXISTING | 226 |
+| EXISTING | 227 |
 | CONFLICT | 0 |
