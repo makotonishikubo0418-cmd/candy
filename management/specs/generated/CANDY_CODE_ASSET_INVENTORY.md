@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-03T14:26:29+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-03T15:26:08+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 3dc0ead9d51f5e5c2b1e6b1978402053a333a81e
-> State fingerprint: sha256:781451895951d9b892725a11469004c1edfae9290e2ae0552b4477d9b00b62fb
-> Population: Public PHP files: 342 / assets: 1020
+> Commit: 1a395f3bed5f761f5269d54a748fc287c3c865a9
+> State fingerprint: sha256:c6a051b2d27d1c9187961e594baf21700e25e9d68afe9a92fafb8e9c6ad92870
+> Population: Public PHP files: 343 / assets: 1024
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 898 |
+| .jpg | 902 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 297 |
+| HP/imgHtml/new_202601/blog | 301 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -325,6 +325,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:unique-skills-girls | 4 | NONE | OK |
 | blog:waiting-room-facilities | 4 | NONE | OK |
 | blog:words-that-make-women-happy | 4 | NONE | OK |
+| blog:work-clothes | 4 | NONE | OK |
 | hotel:aquagardenhotelfukumaru | 6 | NONE | OK |
 | hotel:arthotelkagoshima | 6 | NONE | OK |
 | hotel:businesshotelatelier | 6 | NONE | OK |
