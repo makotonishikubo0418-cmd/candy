@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-02T18:42:46+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-03T14:26:29+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: c6f6deac50eefa656a80e5807e6e3aca54847ab6
-> State fingerprint: sha256:d50e2929fe12294996574425f9e3fae0b32bd41993e131b9b55bf2c602fa3c76
-> Population: Public PHP files: 341 / assets: 1017
+> Commit: 3dc0ead9d51f5e5c2b1e6b1978402053a333a81e
+> State fingerprint: sha256:781451895951d9b892725a11469004c1edfae9290e2ae0552b4477d9b00b62fb
+> Population: Public PHP files: 342 / assets: 1020
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 895 |
+| .jpg | 898 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 294 |
+| HP/imgHtml/new_202601/blog | 297 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -279,6 +279,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:maimai-profile | 3 | NONE | OK |
 | blog:making | 2 | NONE | OK |
 | blog:mens-esthe-comparison | 3 | NONE | OK |
+| blog:mens-hands | 3 | NONE | OK |
 | blog:muchimuchigirl | 5 | NONE | OK |
 | blog:newcomer-veteran | 2 | NONE | OK |
 | blog:nightwork-style | 2 | NONE | OK |
