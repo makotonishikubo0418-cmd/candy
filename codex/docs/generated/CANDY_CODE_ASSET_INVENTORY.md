@@ -9,13 +9,13 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `codex/scripts/candy_site_state.py`, `codex/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-08-12T07:26:11+09:00 (reproducible generation baseline)
-> Branch: main
-> Commit: 9640d055e3e42d000e551c5fd992b9b70c9f11e4
-> State fingerprint: sha256:be8b958d85c0f4727fb89031ca64cb1a88ccb5659daa15500f50283115ceedaa
-> Population: Public PHP files: 149 / assets: 708
+> Generated at: 2026-11-01T20:10:21+09:00 (reproducible generation baseline)
+> Branch: feature/member-loyalty-mypage
+> Commit: 4f790a89fa867d6bad0ab1883c31d2c18ab723fe
+> State fingerprint: sha256:81f8165f67e8baba601d0e7587f7ec8cf4ba7bc81fa5bb855d7074ac94f37207
+> Population: Public PHP files: 149 / assets: 720
 > Generator: `codex/scripts/candy_site_state.py` with `codex/scripts/candy_site_state_render.py`
-> Result: Missing references: 20 / duplicate hash groups: 10
+> Result: Missing references: 23 / duplicate hash groups: 10
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
 
 Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by [CANDY_CODE_REFERENCE_INVENTORY.md](CANDY_CODE_REFERENCE_INVENTORY.md).
@@ -31,11 +31,9 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .gif | 5 |
 | .jpg | 536 |
 | .js | 19 |
-| .mp4 | 2 |
-| .png | 66 |
+| .png | 81 |
 | .svg | 2 |
 | .ttf | 16 |
-| .webm | 1 |
 | .webp | 9 |
 | .woff | 16 |
 | .woff2 | 1 |
@@ -46,6 +44,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 |---|---:|
 | HP/css | 18 |
 | HP/font | 50 |
+| HP/images/member | 15 |
 | HP/imgCss/pc | 19 |
 | HP/imgCss/s | 22 |
 | HP/imgHtml | 19 |
@@ -59,7 +58,6 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/pc | 20 |
 | HP/imgHtml/s | 14 |
 | HP/js | 19 |
-| HP/movie | 3 |
 | HP/source | 1 |
 
 ## Assets by Page
@@ -230,6 +228,9 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601/area/kagoshima-deliveryhealth-area-aaaaaaaaaaaaaaaaaaaa_2.jpg | HP/source/template_kagoshima-deliveryhealth-area.html |
 | HP/imgHtml/new_202601/blog/aaaaaaaaaaaaaaaaaaaa.jpg | HP/source/template_kagoshima-deliveryhealth-blog.html |
 | HP/imgHtml/new_202601/hotel/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg | HP/source/template_kagoshima-deliveryhealth-hotel.html |
+| HP/movie/candyStyle.mp4 | HP/source/index.html |
+| HP/movie/howToMyPage.mp4 | HP/source/mypage.html |
+| HP/movie/howToMyPage.webm | HP/source/mypage.html |
 | imgHtml/new_202601/candy_img1.jpg | HP/source/style.css |
 | imgHtml/new_202601/candy_img1_sp.jpg | HP/source/style.css |
 | imgHtml/new_202601/shop/candy.jpg | HP/source/style.css |
@@ -249,6 +250,7 @@ These candidates may be referenced dynamically and are not deletion decisions.
 |---|---:|---|
 | HP/css | 6 | girls_page_content.css, job.css, member.css, new_main.css, new_page.css |
 | HP/font | 6 | freightdispbold-webfont.eot, freightdispbold-webfont.ttf, freightdispbold-webfont.woff, PlayfairDisplay-Bold.eot, PlayfairDisplay-Bold.ttf |
+| HP/images/member | 15 | _debug_handle_49.0_22.png, _debug_handle_49.0_28.png, _debug_handle_50.0_22.png, _debug_handle_50.0_24.png, _debug_handle_50.0_28.png |
 | HP/imgCss/pc | 18 | cdIcoLoveBtn.png, cdIcoLoveBtn_on.png, cdIcoPhoto.png, cssSprite_sp.png, entranceLogo.png |
 | HP/imgCss/s | 20 | cdIcoLoveBtn.png, cdIcoLoveBtn_on.png, cdIcoPhoto.png, entranceLogo.png, entranceR18.png |
 | HP/imgHtml | 4 | age_verification.jpg, entranceBg.jpg, twitter.svg, unnamed.jpg |

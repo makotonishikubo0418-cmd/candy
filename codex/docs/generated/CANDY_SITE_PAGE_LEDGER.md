@@ -9,10 +9,10 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_SITE_PAGE_LEDGER.tsv`, stable structure specifications, and category specifications
 > Related Implementation Files: `codex/scripts/candy_site_state.py`, `codex/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-08-12T07:26:11+09:00 (reproducible generation baseline)
-> Branch: main
-> Commit: 9640d055e3e42d000e551c5fd992b9b70c9f11e4
-> State fingerprint: sha256:be8b958d85c0f4727fb89031ca64cb1a88ccb5659daa15500f50283115ceedaa
+> Generated at: 2026-11-01T20:10:21+09:00 (reproducible generation baseline)
+> Branch: feature/member-loyalty-mypage
+> Commit: 4f790a89fa867d6bad0ab1883c31d2c18ab723fe
+> State fingerprint: sha256:81f8165f67e8baba601d0e7587f7ec8cf4ba7bc81fa5bb855d7074ac94f37207
 > Population: Public PHP files: 149
 > Generator: `codex/scripts/candy_site_state.py` with `codex/scripts/candy_site_state_render.py`
 > Result: COMPLETE=143 / SPECIAL=6

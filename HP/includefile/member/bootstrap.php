@@ -35,6 +35,7 @@ require_once MEMBER_INCLUDE_DIR . '/MemberDb.php';
 require_once MEMBER_INCLUDE_DIR . '/MemberSms.php';
 require_once MEMBER_INCLUDE_DIR . '/MemberCti.php';
 require_once MEMBER_INCLUDE_DIR . '/MemberPhones.php';
+require_once MEMBER_INCLUDE_DIR . '/MemberPhoneChange.php';
 require_once MEMBER_INCLUDE_DIR . '/MemberNotification.php';
 require_once MEMBER_INCLUDE_DIR . '/MemberMail.php';
 require_once MEMBER_INCLUDE_DIR . '/MemberProfile.php';

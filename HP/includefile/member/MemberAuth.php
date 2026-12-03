@@ -145,6 +145,10 @@ class MemberAuth
 
     public function linkCtiGuest($memberId, $phone)
     {
+        $current = $this->mdb->findMemberById((int) $memberId);
+        if ($current !== null && !empty($current['guest_id'])) {
+            return array('status' => 0, 'guest_id' => (int) $current['guest_id'], 'message' => 'already_linked');
+        }
         $link = MemberCti::linkGuestByPhone($phone, $this->mdb, $memberId);
         if ($link['status'] === 0 && $link['guest_id'] !== null) {
             $this->mdb->updateGuestId($memberId, $link['guest_id']);

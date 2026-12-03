@@ -237,13 +237,13 @@ class MemberHistory
     {
         $clubId = (int)$clubId;
         $out = array();
-        $res = @mysqli_query($conn, "SELECT course_name FROM course_master WHERE shop_id = {$clubId} AND status = 1 ORDER BY sort_order ASC, id ASC");
+        $res = @mysqli_query($conn, "SELECT * FROM course_master WHERE shop_id = {$clubId} AND status = 1 ORDER BY sort_order ASC, id ASC");
         if (!$res) {
             return $out;
         }
         while ($row = mysqli_fetch_assoc($res)) {
             $name = trim((string)$row['course_name']);
-            $min = (int)preg_replace('/\D+/', '', $name);
+            $min = isset($row['course_minutes']) ? (int)$row['course_minutes'] : (int)preg_replace('/\D+/', '', $name);
             if ($min > 0 && $name !== '' && !isset($out[$min])) {
                 $out[$min] = $name;
             }

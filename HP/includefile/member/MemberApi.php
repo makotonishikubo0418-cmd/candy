@@ -471,24 +471,18 @@ class MemberApi
         }
 
         $memberId = (int)$member['id'];
-        $phones = new MemberPhones($this->mdb);
-        $requireRelogin = false;
-
-        if ($action === 'change_primary') {
-            $result = $phones->changePrimaryNumber($memberId, $newPhone);
-            $requireRelogin = true;
-        } else {
-            $result = $phones->addPhone($memberId, $newPhone);
-        }
+        $result = (new MemberPhoneChange($this->mdb))->change($member, $newPhone, $action);
+        $requireRelogin = $action === 'change_primary';
 
         if ($result['status'] !== 0) {
             $fe = array('phone' => $result['message']);
             MemberUtil::fieldErrorResponse($result['message'], $fe);
         }
 
-        $this->auth->linkCtiGuest($memberId, $newPhone);
         if ($requireRelogin) {
-            $this->auth->revokeAllSessions($memberId);
+            // Sessions were revoked inside the same transaction as the number change.
+            MemberUtil::clearCookie(MemberUtil::cookieName('session'));
+            MemberUtil::clearCookie(MemberUtil::cookieName('remember'));
             $this->mdb->audit($memberId, 'phone_change', 'new_phone=' . MemberUtil::maskPhone($newPhone));
             MemberUtil::jsonResponse(0, '電話番号を変更しました。再度ログインしてください', array('require_relogin' => true));
         }

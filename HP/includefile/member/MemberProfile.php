@@ -67,7 +67,7 @@ class MemberProfile
             if ($nickname !== '' && !MemberUtil::isValidNickname($nickname)) {
                 $fieldErrors['nickname'] = 'ニックネームは日本語・カタカナ・英数字で入力してください';
             } else {
-                $updates['nickname'] = $this->mdb->escape($nickname);
+                $updates['nickname'] = ($nickname === '') ? 'NULL' : ("'" . $this->mdb->escape($nickname) . "'");
             }
         }
 
@@ -127,6 +127,15 @@ class MemberProfile
         $this->mdb->audit($memberId, 'profile_update', implode(',', $auditKeys));
 
         $member = $this->mdb->findMemberById($memberId);
+        if (!$member) {
+            return array('status' => -1, 'message' => '会員情報の保存結果を確認できませんでした');
+        }
+        if (array_key_exists('nickname', $updates)) {
+            $saved = isset($member['nickname']) ? (string)$member['nickname'] : '';
+            if ($saved !== trim((string)$input['nickname'])) {
+                return array('status' => -1, 'message' => 'ニックネームを保存できませんでした');
+            }
+        }
         return array('status' => 0, 'message' => '会員情報を更新しました', 'data' => $this->buildPayload($member));
     }
 

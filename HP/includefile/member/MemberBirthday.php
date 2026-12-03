@@ -155,18 +155,22 @@ class MemberBirthday
             if ($res) {
                 mysqli_free_result($res);
             }
-            if (!$ready || self::recentlyGranted($conn, $guestId, $today)) {
+            if (!$ready) {
                 mysqli_close($conn);
                 return null;
+            }
+            if (!mysqli_begin_transaction($conn)) throw new RuntimeException('birthday transaction failed');
+            // Serialize page grants with the CTI daily birthday job on the stable guest row.
+            $lock = mysqli_query($conn, "SELECT id FROM guests WHERE id = {$guestId} FOR UPDATE");
+            if (!$lock || mysqli_num_rows($lock) !== 1) throw new RuntimeException('birthday guest unavailable');
+            mysqli_free_result($lock);
+            if (self::recentlyGranted($conn, $guestId, $today)) {
+                mysqli_rollback($conn); mysqli_close($conn); return null;
             }
             $rule = self::rule($conn, $clubId, self::rankCode($conn, $guestId));
-            if ($rule === null) {
-                mysqli_close($conn);
-                return null;
-            }
+            if ($rule === null) { mysqli_rollback($conn); mysqli_close($conn); return null; }
             $memberSql = $memberId ? (string)(int)$memberId : 'NULL';
             $amount = (int)$rule['amount_yen'];
-            mysqli_begin_transaction($conn);
             if (!mysqli_query($conn, "INSERT IGNORE INTO login_bonus_plays"
                 . " (club_id, guest_id, member_account_id, play_date, kind, streak_days, prize_type, amount, created_at)"
                 . " VALUES ({$clubId}, {$guestId}, {$memberSql}, '{$target}', 'birthday', 0, 'coupon', {$amount}, NOW())")) {
@@ -181,8 +185,8 @@ class MemberBirthday
             $expireDays = (int)$rule['expire_days'];
             $expiresAt = $expireDays < 0 ? null : date('Y-m-d', strtotime('+' . max(1, $expireDays) . ' days'));
             $ticketId = MemberLoginBonus::grantCoupon($conn, $guestId, $clubId, $amount, 'birthday', 'お誕生日特典', $expiresAt);
-            mysqli_query($conn, "UPDATE login_bonus_plays SET coupon_ticket_id = {$ticketId} WHERE id = {$playId}");
-            mysqli_commit($conn);
+            if (!mysqli_query($conn, "UPDATE login_bonus_plays SET coupon_ticket_id = {$ticketId} WHERE id = {$playId}")) throw new RuntimeException('birthday record update failed');
+            if (!mysqli_commit($conn)) throw new RuntimeException('birthday commit failed');
             mysqli_close($conn);
             return array('amount_yen' => $amount, 'birthday' => $target);
         } catch (Throwable $e) {

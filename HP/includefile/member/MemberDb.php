@@ -20,6 +20,39 @@ class MemberDb
         return $this->db->Query($sql);
     }
 
+    public function checkedQuery($sql)
+    {
+        $result = $this->query($sql);
+        if ($result === false) throw new RuntimeException('member_phone_database_error');
+        return $result;
+    }
+
+    public function isLocalConnection()
+    {
+        $info = strtolower(mysqli_get_host_info($this->db->Conn));
+        return strpos($info, 'localhost') === 0 || strpos($info, '127.0.0.1') === 0;
+    }
+
+    public function supportsAtomicMemberChanges($ctiSchema)
+    {
+        if (!preg_match('/^[A-Za-z0-9_]+$/D', $ctiSchema)) return false;
+        $schema = $this->escape($ctiSchema);
+        $rows = $this->checkedRows("SELECT ENGINE FROM information_schema.TABLES WHERE"
+            . " (TABLE_SCHEMA = DATABASE() AND TABLE_NAME IN ('customers_accounts','customers_phones','customers_sessions','customers_remember_tokens'))"
+            . " OR (TABLE_SCHEMA = '{$schema}' AND TABLE_NAME IN ('guests','member_phone_changes'))");
+        if (count($rows) !== 6) return false;
+        foreach ($rows as $row) if (strtolower((string)$row['ENGINE']) !== 'innodb') return false;
+        return true;
+    }
+
+    public function checkedRows($sql)
+    {
+        $result = $this->checkedQuery($sql);
+        $rows = array();
+        while ($row = $this->db->Fetch_Array($result)) $rows[] = $row;
+        return $rows;
+    }
+
     public function fetchOne($sql)
     {
         $result = $this->query($sql);
