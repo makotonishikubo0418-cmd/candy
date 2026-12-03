@@ -3529,6 +3529,62 @@
 .blog-page:where(.blog-theme-bright-apricot-orange) .blog-nowrap {
 	white-space: nowrap;
 }
+/* 01-xx. ソフトセージグリーン：deep-pinkの基本レイアウトに重ねる配色（基準 #7FA58C） */
+.blog-page:where(.blog-theme-soft-sage-green) {
+	--blog-accent: #7FA58C;
+	--blog-accent-dark: #4E7A63;
+	--blog-accent-deep: #2F4A3B;
+	--blog-pale: #F3F8F5;
+	--blog-surface-soft: #F9FCFA;
+	--blog-border: rgba(127, 165, 140, 0.26);
+	--blog-shadow-sm: 0 10px 30px rgba(47, 74, 59, 0.07);
+	--blog-shadow-md: 0 18px 48px rgba(47, 74, 59, 0.12);
+	--blog-hero-background: #2A3B31;
+	--blog-toc-background: linear-gradient(145deg, #F3F8F5 0%, #fff 76%);
+	--blog-heading-bar-background: var(--blog-accent);
+	--blog-callout-background: linear-gradient(135deg, #F3F8F5, #fff);
+	--blog-callout-bar-background: var(--blog-accent);
+	--blog-checklist-border: rgba(47, 74, 59, 0.08);
+	--blog-checklist-dot-shadow: 0 0 0 5px rgba(127, 165, 140, 0.14);
+	--blog-card-background: linear-gradient(180deg, #fff 0%, #fff 72%, #F9FCFA 100%);
+	--blog-card-bar-background: linear-gradient(90deg, var(--blog-accent), #B5CFBE);
+	--blog-card-text: #3C5446;
+	--blog-photo-shadow: 0 20px 50px rgba(47, 74, 59, 0.15);
+	--blog-caption-text: #3C5446;
+	--blog-caption-shadow: 0 14px 32px rgba(47, 74, 59, 0.1);
+	--blog-cta-background: linear-gradient(135deg, #36513F 0%, #4E7A63 100%);
+	--blog-cta-shadow: 0 20px 48px rgba(47, 74, 59, 0.2);
+	--blog-cta-decoration-background: radial-gradient(circle, rgba(127, 165, 140, 0.32), rgba(127, 165, 140, 0));
+	--blog-cta-eyebrow: #DCEBE1;
+	--blog-primary-background: linear-gradient(135deg, #7FA58C, #4E7A63);
+	--blog-primary-shadow: 0 10px 24px rgba(47, 74, 59, 0.25);
+	--blog-primary-hover-background: linear-gradient(135deg, #8DB39A, #416B55);
+	--blog-related-border: rgba(127, 165, 140, 0.22);
+	--blog-related-link-border: rgba(127, 165, 140, 0.22);
+}
+
+.blog-page:where(.blog-theme-soft-sage-green) .bt-pk-xl {
+	background: var(--blog-primary-background);
+}
+
+.blog-page:where(.blog-theme-soft-sage-green) .bt-pk-xl:hover {
+	background: var(--blog-primary-hover-background);
+}
+
+.blog-page:where(.blog-theme-soft-sage-green) .faq-question:hover,
+.blog-page:where(.blog-theme-soft-sage-green) .faq-item.active .faq-question {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-soft-sage-green) .blog-section strong,
+.blog-page:where(.blog-theme-soft-sage-green) .blog-lead strong {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-soft-sage-green) .blog-nowrap {
+	white-space: nowrap;
+}
+
 /* 02. 記事全体の基本設定 */
 
 .blog-page {

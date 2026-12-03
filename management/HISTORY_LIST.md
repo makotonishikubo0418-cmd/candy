@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 退店事情・求人ブログの作成と公開 | [20261203_CREATE_blog-quit.md](history/20261203_CREATE_blog-quit.md) |
 | CREATE | 笑顔美人特集ブログの作成と公開 | [20261202_CREATE_blog-smile.md](history/20261202_CREATE_blog-smile.md) |
 | CREATE | 体型と魅力・求人ブログの作成と公開 | [20261202_CREATE_blog-body-type.md](history/20261202_CREATE_blog-body-type.md) |
 | CREATE | コスプレ衣装ブログの作成と公開 | [20261202_CREATE_blog-cosplay.md](history/20261202_CREATE_blog-cosplay.md) |

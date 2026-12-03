@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-02T17:48:49+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-02T18:42:46+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 22089a8a4ba51bc3c563123a796dbb58b6b58e74
-> State fingerprint: sha256:97e34c51ed3d5efa81e1b190682d70d5f0cc28a35bb34c2355311c45412107bf
-> Population: Public PHP files: 340 / assets: 1013
+> Commit: c6f6deac50eefa656a80e5807e6e3aca54847ab6
+> State fingerprint: sha256:d50e2929fe12294996574425f9e3fae0b32bd41993e131b9b55bf2c602fa3c76
+> Population: Public PHP files: 341 / assets: 1017
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 891 |
+| .jpg | 895 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 290 |
+| HP/imgHtml/new_202601/blog | 294 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -299,6 +299,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:privacy-measures | 2 | NONE | OK |
 | blog:private-waiting-room | 3 | NONE | OK |
 | blog:profile-photo | 4 | NONE | OK |
+| blog:quit | 4 | NONE | OK |
 | blog:repeat-tips | 4 | NONE | OK |
 | blog:retort-curry | 3 | NONE | OK |
 | blog:return-to-work | 4 | NONE | OK |
