@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-03T16:21:40+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-04T14:59:04+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 48616acff25385e745f437ec49d3be4ffea79a66
-> State fingerprint: sha256:9debf4ae96875d87097ce2311c92278d1dc5db6399b2d1d966c4ea0fa3cceb9c
-> Population: Public PHP files: 344 / assets: 1037
+> Commit: a615a3dc2cee59d8f083ffedc81ad5d958107708
+> State fingerprint: sha256:7a61ef0e052f812041157667c94d80f7644aaa61f586bd169807d5d92205c752
+> Population: Public PHP files: 345 / assets: 1037
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -238,6 +238,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | area:yusukicho | 6 | NONE | OK |
 | blog:30s-40s-job | 3 | NONE | OK |
 | blog:3p-course | 7 | NONE | OK |
+| blog:40-questions | 5 | NONE | OK |
 | blog:autumn-winter-cuddle | 1 | NONE | OK |
 | blog:beautiful-cute | 5 | NONE | OK |
 | blog:beautiful-skin | 5 | NONE | OK |
@@ -433,7 +434,7 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 10 | kagoshima-deliveryhealth-blog-40-questions_1.jpg, kagoshima-deliveryhealth-blog-40-questions_2.jpg, kagoshima-deliveryhealth-blog-40-questions_3.jpg, kagoshima-deliveryhealth-blog-40-questions_4.jpg, kagoshima-deliveryhealth-blog-40-questions_5.jpg |
+| HP/imgHtml/new_202601/blog | 5 | kagoshima-deliveryhealth-blog-romantic-girls_1.jpg, kagoshima-deliveryhealth-blog-romantic-girls_2.jpg, kagoshima-deliveryhealth-blog-romantic-girls_3.jpg, kagoshima-deliveryhealth-blog-romantic-girls_4.jpg, kagoshima-deliveryhealth-blog-romantic-girls_5.jpg |
 
 ## Required Same-Content Path Groups
 

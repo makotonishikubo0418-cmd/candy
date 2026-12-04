@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-03
+Updated: 2026-12-04
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 在籍女性4人に聞いた40の質問・求人ブログの作成と公開 | [20261204_CREATE_blog-40-questions.md](history/20261204_CREATE_blog-40-questions.md) |
 | CREATE | キスブログの作成と公開 | [20261204_CREATE_blog-kiss.md](history/20261204_CREATE_blog-kiss.md) |
 | CREATE | 服装事情・求人ブログの作成と公開 | [20261203_CREATE_blog-work-clothes.md](history/20261203_CREATE_blog-work-clothes.md) |
 | CREATE | 男性の手元ブログの作成と公開 | [20261203_CREATE_blog-mens-hands.md](history/20261203_CREATE_blog-mens-hands.md) |
