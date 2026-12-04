@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-04T14:59:04+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-04T15:48:46+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: a615a3dc2cee59d8f083ffedc81ad5d958107708
-> State fingerprint: sha256:7a61ef0e052f812041157667c94d80f7644aaa61f586bd169807d5d92205c752
-> Population: Public PHP files: 345 / assets: 1037
+> Commit: 7ac8ac10bd1a34df82904e45dbd790246ee43745
+> State fingerprint: sha256:7a81a102f5ba15e28339df06bc1a0ac53d4c04855a613033a2ce0017e5bfdd5a
+> Population: Public PHP files: 346 / assets: 1037
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -307,6 +307,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:retort-curry | 3 | NONE | OK |
 | blog:return-to-work | 4 | NONE | OK |
 | blog:review-rating | 3 | NONE | OK |
+| blog:romantic-girls | 5 | NONE | OK |
 | blog:same-day-reservation | 2 | NONE | OK |
 | blog:seiso-girls | 4 | NONE | OK |
 | blog:shimei-change | 3 | NONE | OK |
@@ -434,7 +435,6 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 5 | kagoshima-deliveryhealth-blog-romantic-girls_1.jpg, kagoshima-deliveryhealth-blog-romantic-girls_2.jpg, kagoshima-deliveryhealth-blog-romantic-girls_3.jpg, kagoshima-deliveryhealth-blog-romantic-girls_4.jpg, kagoshima-deliveryhealth-blog-romantic-girls_5.jpg |
 
 ## Required Same-Content Path Groups
 
