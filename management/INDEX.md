@@ -1,6 +1,6 @@
 # Candy Management Document Index
 
-Updated: 2026-11-05
+Updated: 2026-12-04
 
 Parent document: [`AGENTS.md`](../AGENTS.md)
 
@@ -110,6 +110,7 @@ Common management documents are stored under `management/`.
 | [`SERVER_MANAGEMENT.md`](SERVER_MANAGEMENT.md) | Manages Candy production server configuration, connections, permissions, publication and execution environments, scheduled processing, communications, logs, and READ-ONLY checks. |
 | [`MANAGEMENT_SYSTEM_OVERVIEW.md`](MANAGEMENT_SYSTEM_OVERVIEW.md) | Describes the management system's purpose, responsibility separation, and design principles; its former-layout descriptions are not the current location index. |
 | [`SAFETY_PROTOCOL.md`](SAFETY_PROTOCOL.md) | Manages target classification, protected files, pre-execution checks, and recovery conditions for deletion, movement, and bulk operations. |
+| [`BLOG_CURSOR_HANDOFF.md`](BLOG_CURSOR_HANDOFF.md) | Entry document for handing over Candy blog creation to a Cursor session on another PC; does not redefine blog specifications. |
 
 ## 5. Feature Management Documents
 
