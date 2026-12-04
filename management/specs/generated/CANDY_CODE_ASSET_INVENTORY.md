@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-04T15:48:46+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-04T16:17:32+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 7ac8ac10bd1a34df82904e45dbd790246ee43745
-> State fingerprint: sha256:7a81a102f5ba15e28339df06bc1a0ac53d4c04855a613033a2ce0017e5bfdd5a
-> Population: Public PHP files: 346 / assets: 1037
+> Commit: d18910dbfc0985bb5158f8f99d137523cf3ca696
+> State fingerprint: sha256:f8afd9733c00d16d654eda9281ba079c3960d6d69363c73e5574935044638daf
+> Population: Public PHP files: 347 / assets: 1040
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 915 |
+| .jpg | 918 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 314 |
+| HP/imgHtml/new_202601/blog | 317 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -318,6 +318,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:shy | 2 | NONE | OK |
 | blog:slendergirl | 7 | NONE | OK |
 | blog:smile | 3 | NONE | OK |
+| blog:staff-training | 3 | NONE | OK |
 | blog:static-electricity | 3 | NONE | OK |
 | blog:sudden-ideas | 2 | NONE | OK |
 | blog:tallbeautygirl | 7 | NONE | OK |

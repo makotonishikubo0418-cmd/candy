@@ -4,6 +4,7 @@ Updated: 2026-12-04
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | スタッフ接客研修・求人ブログの作成と公開 | [20261204_CREATE_blog-staff-training.md](history/20261204_CREATE_blog-staff-training.md) |
 | CREATE | 恋人気分・甘い雰囲気のキャンディ女子特集ブログの作成と公開 | [20261204_CREATE_blog-romantic-girls.md](history/20261204_CREATE_blog-romantic-girls.md) |
 | CREATE | 在籍女性4人に聞いた40の質問・求人ブログの作成と公開 | [20261204_CREATE_blog-40-questions.md](history/20261204_CREATE_blog-40-questions.md) |
 | CREATE | キスブログの作成と公開 | [20261204_CREATE_blog-kiss.md](history/20261204_CREATE_blog-kiss.md) |
