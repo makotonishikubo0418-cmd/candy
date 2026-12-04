@@ -4,6 +4,7 @@ Updated: 2026-12-03
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | キスブログの作成と公開 | [20261204_CREATE_blog-kiss.md](history/20261204_CREATE_blog-kiss.md) |
 | CREATE | 服装事情・求人ブログの作成と公開 | [20261203_CREATE_blog-work-clothes.md](history/20261203_CREATE_blog-work-clothes.md) |
 | CREATE | 男性の手元ブログの作成と公開 | [20261203_CREATE_blog-mens-hands.md](history/20261203_CREATE_blog-mens-hands.md) |
 | CREATE | 退店事情・求人ブログの作成と公開 | [20261203_CREATE_blog-quit.md](history/20261203_CREATE_blog-quit.md) |
