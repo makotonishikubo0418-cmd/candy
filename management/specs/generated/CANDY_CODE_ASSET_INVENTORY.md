@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-05T12:38:26+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-05T13:24:44+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: e93520a46aa420128a06b0c41dd32ed3a31e97c1
-> State fingerprint: sha256:844fdcaee4a86586bed1fa08eb1f0063b533ac9617b1669154796b11621d13e1
-> Population: Public PHP files: 350 / assets: 1058
+> Commit: 24b7266d6cdfaef8fbbfbf7c4f86fe8911c991fd
+> State fingerprint: sha256:5cfb0106b376873dfe82ba33c9b944ec4591ab4e5c7312163e50f66191fcea56
+> Population: Public PHP files: 351 / assets: 1063
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 936 |
+| .jpg | 941 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 335 |
+| HP/imgHtml/new_202601/blog | 340 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -269,6 +269,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:healing-girls | 4 | NONE | OK |
 | blog:high-income-salary | 2 | NONE | OK |
 | blog:high-paying-jobs | 4 | NONE | OK |
+| blog:highly-sensitive-women | 5 | NONE | OK |
 | blog:honban | 3 | NONE | OK |
 | blog:hotel-comparison_1 | 3 | NONE | OK |
 | blog:idol-type | 5 | NONE | OK |
