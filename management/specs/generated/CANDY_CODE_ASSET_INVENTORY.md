@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-05T14:12:07+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-05T15:03:25+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: a62d25f1e7d1eec96c28450e5a39da3f41a993bb
-> State fingerprint: sha256:c6cdcc89faa1a09a9a8ded6cee56505646ca8cf758e3a0a6f65a3118ffb0c647
-> Population: Public PHP files: 352 / assets: 1063
+> Commit: 877465ff217212a71084cdd2902326e61a1ce7e3
+> State fingerprint: sha256:3ce640f66b463875cfa1a6a696f63622fdf74a0b0d18106e24f853c068205187
+> Population: Public PHP files: 353 / assets: 1067
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 941 |
+| .jpg | 945 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 340 |
+| HP/imgHtml/new_202601/blog | 344 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -260,6 +260,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:double-work | 2 | NONE | OK |
 | blog:established-vs-new-shop | 3 | NONE | OK |
 | blog:first-impression | 2 | NONE | OK |
+| blog:fluffy-bust | 4 | NONE | OK |
 | blog:fun-conversation | 1 | NONE | OK |
 | blog:gap-moe | 4 | NONE | OK |
 | blog:girl-choice | 3 | NONE | OK |
