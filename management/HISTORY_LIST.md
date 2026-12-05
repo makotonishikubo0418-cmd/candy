@@ -4,6 +4,7 @@ Updated: 2026-12-05
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | ふわふわおっぱい特集ブログへのプロフィールリンク追加 | [20261205_MODIFY_blog-fluffy-bust-profile-links.md](history/20261205_MODIFY_blog-fluffy-bust-profile-links.md) |
 | CREATE | ふわふわおっぱい特集ブログの作成と公開 | [20261205_CREATE_blog-fluffy-bust.md](history/20261205_CREATE_blog-fluffy-bust.md) |
 | CREATE | 年末年始に働く過ごし方・求人ブログの作成と公開 | [20261205_CREATE_blog-new-year-work.md](history/20261205_CREATE_blog-new-year-work.md) |
 | CREATE | 感度抜群女子ブログの作成と公開 | [20261205_CREATE_blog-highly-sensitive-women.md](history/20261205_CREATE_blog-highly-sensitive-women.md) |
