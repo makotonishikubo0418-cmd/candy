@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-04T19:01:31+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-05T12:38:26+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: c57ca16cb86d1d3451bb86cac675e353f517d6b1
-> State fingerprint: sha256:83038495537da04f6700b20c6c94d5eb296733a104238bf85bcd3797de15c4b6
-> Population: Public PHP files: 349 / assets: 1058
+> Commit: e93520a46aa420128a06b0c41dd32ed3a31e97c1
+> State fingerprint: sha256:844fdcaee4a86586bed1fa08eb1f0063b533ac9617b1669154796b11621d13e1
+> Population: Public PHP files: 350 / assets: 1058
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -331,6 +331,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:unique-skills-girls | 4 | NONE | OK |
 | blog:waiting-room-facilities | 4 | NONE | OK |
 | blog:words-that-make-women-happy | 4 | NONE | OK |
+| blog:work-benefits | 5 | NONE | OK |
 | blog:work-clothes | 4 | NONE | OK |
 | hotel:aquagardenhotelfukumaru | 6 | NONE | OK |
 | hotel:arthotelkagoshima | 6 | NONE | OK |
@@ -438,7 +439,7 @@ These candidates may be referenced dynamically and are not deletion decisions.
 
 | folder | count | examples (first five) |
 |---|---:|---|
-| HP/imgHtml/new_202601/blog | 9 | kagoshima-deliveryhealth-blog-new-year-work_1.jpg, kagoshima-deliveryhealth-blog-new-year-work_2.jpg, kagoshima-deliveryhealth-blog-new-year-work_3.jpg, kagoshima-deliveryhealth-blog-new-year-work_4.jpg, kagoshima-deliveryhealth-blog-work-benefits_1.jpg |
+| HP/imgHtml/new_202601/blog | 4 | kagoshima-deliveryhealth-blog-new-year-work_1.jpg, kagoshima-deliveryhealth-blog-new-year-work_2.jpg, kagoshima-deliveryhealth-blog-new-year-work_3.jpg, kagoshima-deliveryhealth-blog-new-year-work_4.jpg |
 
 ## Required Same-Content Path Groups
 
