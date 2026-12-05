@@ -4,6 +4,7 @@ Updated: 2026-12-05
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 感度抜群女子ブログの作成と公開 | [20261205_CREATE_blog-highly-sensitive-women.md](history/20261205_CREATE_blog-highly-sensitive-women.md) |
 | CREATE | 働いてよかったこと・求人ブログの作成と公開 | [20261205_CREATE_blog-work-benefits.md](history/20261205_CREATE_blog-work-benefits.md) |
 | CREATE | グラコロブログの作成と公開 | [20261205_CREATE_blog-gracoro-2026.md](history/20261205_CREATE_blog-gracoro-2026.md) |
 | CREATE | 清楚系の個性ブログの作成と公開 | [20261204_CREATE_blog-seiso-personality.md](history/20261204_CREATE_blog-seiso-personality.md) |
