@@ -4,6 +4,7 @@ Updated: 2026-12-07
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 体臭・口臭ブログの作成と公開 | [20261207_CREATE_blog-body-odor-bad-breath.md](history/20261207_CREATE_blog-body-odor-bad-breath.md) |
 | CREATE | 面接服装ブログの作成と公開 | [20261207_CREATE_blog-interview-outfit.md](history/20261207_CREATE_blog-interview-outfit.md) |
 | CREATE | 差し入れブログの作成と公開 | [20261207_CREATE_blog-present.md](history/20261207_CREATE_blog-present.md) |
 | MODIFY | 寝落ち習慣ブログの内部リンク余白と表記の調整 | [20261207_MODIFY_blog-bedtime-habit-link-style.md](history/20261207_MODIFY_blog-bedtime-habit-link-style.md) |
