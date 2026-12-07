@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-07T15:24:03+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-07T16:37:19+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 0c3f50043814417aea204635367ef2272fc334e4
-> State fingerprint: sha256:0e59547b633d17661b18d98f4cd2f8938b15eaa17362a256922a4a6728ec6a1e
-> Population: Public PHP files: 355 / assets: 1076
+> Commit: 324d5475529b2f565c8ae94c63a197e207496929
+> State fingerprint: sha256:0d207248a51fc6c981b88cdd54cabc49454dd994529dbf254cd591e54e98de16
+> Population: Public PHP files: 356 / assets: 1081
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 954 |
+| .jpg | 959 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 353 |
+| HP/imgHtml/new_202601/blog | 358 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -304,6 +304,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:pocchari-recruit | 3 | NONE | OK |
 | blog:poccharigirl | 7 | NONE | OK |
 | blog:premiumqueen | 4 | NONE | OK |
+| blog:present | 5 | NONE | OK |
 | blog:price-comparison | 3 | NONE | OK |
 | blog:privacy-measures | 2 | NONE | OK |
 | blog:private-waiting-room | 3 | NONE | OK |
