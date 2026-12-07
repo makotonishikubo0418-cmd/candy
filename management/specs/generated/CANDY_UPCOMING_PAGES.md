@@ -9,13 +9,13 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: Category queue/classification documents and the three TSV children listed below
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-07T16:37:19+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-07T18:23:26+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 324d5475529b2f565c8ae94c63a197e207496929
-> State fingerprint: sha256:0d207248a51fc6c981b88cdd54cabc49454dd994529dbf254cd591e54e98de16
-> Population: Unique candidates: 242 / Text records: 242
+> Commit: 9c105a3ddef8e686d5cdb85e65e15c62bae30a39
+> State fingerprint: sha256:a847ec0e6362abba0175feae021e8fc238f4fef756808ae41ca30efeab22e0e0
+> Population: Unique candidates: 241 / Text records: 241
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
-> Result: READY=5 / BLOCKED=10 / EXISTING=227 / CONFLICT=0
+> Result: READY=5 / BLOCKED=10 / EXISTING=226 / CONFLICT=0
 > Unverified scope: Text accuracy, Git tracking, and the owner's publication decision
 
 This Markdown parent owns cross-category scope and summary. Complete candidate rows are split by data class, not arbitrary parts:
@@ -23,12 +23,12 @@ This Markdown parent owns cross-category scope and summary. Complete candidate r
 | category | candidates | detail child |
 |---|---:|---|
 | area | 158 | [CANDY_UPCOMING_AREA_PAGES.tsv](CANDY_UPCOMING_AREA_PAGES.tsv) |
-| blog | 12 | [CANDY_UPCOMING_BLOG_PAGES.tsv](CANDY_UPCOMING_BLOG_PAGES.tsv) |
+| blog | 11 | [CANDY_UPCOMING_BLOG_PAGES.tsv](CANDY_UPCOMING_BLOG_PAGES.tsv) |
 | hotel | 72 | [CANDY_UPCOMING_HOTEL_PAGES.tsv](CANDY_UPCOMING_HOTEL_PAGES.tsv) |
 
 | gate | candidates |
 |---|---:|
 | READY | 5 |
 | BLOCKED | 10 |
-| EXISTING | 227 |
+| EXISTING | 226 |
 | CONFLICT | 0 |

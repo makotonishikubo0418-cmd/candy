@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-07T16:37:19+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-07T18:23:26+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 324d5475529b2f565c8ae94c63a197e207496929
-> State fingerprint: sha256:0d207248a51fc6c981b88cdd54cabc49454dd994529dbf254cd591e54e98de16
-> Population: Public PHP files: 356 / assets: 1081
+> Commit: 9c105a3ddef8e686d5cdb85e65e15c62bae30a39
+> State fingerprint: sha256:a847ec0e6362abba0175feae021e8fc238f4fef756808ae41ca30efeab22e0e0
+> Population: Public PHP files: 357 / assets: 1086
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 959 |
+| .jpg | 964 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 358 |
+| HP/imgHtml/new_202601/blog | 363 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -276,6 +276,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:honban | 3 | NONE | OK |
 | blog:hotel-comparison_1 | 3 | NONE | OK |
 | blog:idol-type | 5 | NONE | OK |
+| blog:interview-outfit | 5 | NONE | OK |
 | blog:kiss | 3 | NONE | OK |
 | blog:kyonyu-girls | 5 | NONE | OK |
 | blog:late-night-job | 2 | NONE | OK |
