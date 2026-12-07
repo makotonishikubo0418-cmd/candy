@@ -4,6 +4,7 @@ Updated: 2026-12-07
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 差し入れブログの作成と公開 | [20261207_CREATE_blog-present.md](history/20261207_CREATE_blog-present.md) |
 | MODIFY | 寝落ち習慣ブログの内部リンク余白と表記の調整 | [20261207_MODIFY_blog-bedtime-habit-link-style.md](history/20261207_MODIFY_blog-bedtime-habit-link-style.md) |
 | MODIFY | 寝落ち習慣ブログのリード文削除と内部リンク移動 | [20261207_MODIFY_blog-bedtime-habit-link.md](history/20261207_MODIFY_blog-bedtime-habit-link.md) |
 | CREATE | 初出勤ブログの作成と公開 | [20261207_CREATE_blog-first-day.md](history/20261207_CREATE_blog-first-day.md) |
