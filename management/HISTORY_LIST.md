@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-05
+Updated: 2026-12-07
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 寝落ち習慣ブログの作成と公開 | [20261207_CREATE_blog-bedtime-habit.md](history/20261207_CREATE_blog-bedtime-habit.md) |
 | MODIFY | ふわふわおっぱい特集ブログへのプロフィールリンク追加 | [20261205_MODIFY_blog-fluffy-bust-profile-links.md](history/20261205_MODIFY_blog-fluffy-bust-profile-links.md) |
 | CREATE | ふわふわおっぱい特集ブログの作成と公開 | [20261205_CREATE_blog-fluffy-bust.md](history/20261205_CREATE_blog-fluffy-bust.md) |
 | CREATE | 年末年始に働く過ごし方・求人ブログの作成と公開 | [20261205_CREATE_blog-new-year-work.md](history/20261205_CREATE_blog-new-year-work.md) |
