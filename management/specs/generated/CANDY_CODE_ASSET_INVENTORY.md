@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-05T18:50:04+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-05T19:07:18+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 124346c2fe49a311c7e4fa0639d6e7d801fa8f78
-> State fingerprint: sha256:792094cc7ccff9fed0cc4854f55d3ca0fc235a4258e3a2a3d4f26c569da379c6
-> Population: Public PHP files: 353 / assets: 1067
+> Commit: be4ce6df49a75526db90d5a29382873a53b58593
+> State fingerprint: sha256:fc10416914de3535453c3266f015375cd0cef29a987b96e86eee56ce15a15657
+> Population: Public PHP files: 354 / assets: 1072
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 945 |
+| .jpg | 950 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 344 |
+| HP/imgHtml/new_202601/blog | 349 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -242,6 +242,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:autumn-winter-cuddle | 1 | NONE | OK |
 | blog:beautiful-cute | 5 | NONE | OK |
 | blog:beautiful-skin | 5 | NONE | OK |
+| blog:bedtime-habit | 5 | NONE | OK |
 | blog:beginner-job | 3 | NONE | OK |
 | blog:beyond-photos | 4 | NONE | OK |
 | blog:bijiri-girls | 5 | NONE | OK |
