@@ -4,6 +4,7 @@ Updated: 2026-12-07
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 初出勤ブログの作成と公開 | [20261207_CREATE_blog-first-day.md](history/20261207_CREATE_blog-first-day.md) |
 | CREATE | 寝落ち習慣ブログの作成と公開 | [20261207_CREATE_blog-bedtime-habit.md](history/20261207_CREATE_blog-bedtime-habit.md) |
 | MODIFY | ふわふわおっぱい特集ブログへのプロフィールリンク追加 | [20261205_MODIFY_blog-fluffy-bust-profile-links.md](history/20261205_MODIFY_blog-fluffy-bust-profile-links.md) |
 | CREATE | ふわふわおっぱい特集ブログの作成と公開 | [20261205_CREATE_blog-fluffy-bust.md](history/20261205_CREATE_blog-fluffy-bust.md) |
