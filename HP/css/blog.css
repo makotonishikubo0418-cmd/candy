@@ -4236,6 +4236,68 @@
 	text-underline-offset: 3px;
 }
 
+/* 01-xx. くすみブルー（#5B9DB5）：deep-pinkの基本レイアウトに重ねる配色（基準 #5B9DB5） */
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) {
+	--blog-accent: #5B9DB5;
+	--blog-accent-dark: #3E7388;
+	--blog-accent-deep: #24485A;
+	--blog-pale: #F1F7F9;
+	--blog-surface-soft: #F7FBFC;
+	--blog-border: rgba(91, 157, 181, 0.26);
+	--blog-shadow-sm: 0 10px 30px rgba(36, 72, 90, 0.07);
+	--blog-shadow-md: 0 18px 48px rgba(36, 72, 90, 0.12);
+	--blog-hero-background: #2A4554;
+	--blog-toc-background: linear-gradient(145deg, #F1F7F9 0%, #fff 76%);
+	--blog-heading-bar-background: var(--blog-accent);
+	--blog-callout-background: linear-gradient(135deg, #F1F7F9, #fff);
+	--blog-callout-bar-background: var(--blog-accent);
+	--blog-checklist-border: rgba(36, 72, 90, 0.08);
+	--blog-checklist-dot-shadow: 0 0 0 5px rgba(91, 157, 181, 0.14);
+	--blog-card-background: linear-gradient(180deg, #fff 0%, #fff 72%, #F7FBFC 100%);
+	--blog-card-bar-background: linear-gradient(90deg, var(--blog-accent), #A9CED8);
+	--blog-card-text: #2F5566;
+	--blog-photo-shadow: 0 20px 50px rgba(36, 72, 90, 0.15);
+	--blog-caption-text: #2F5566;
+	--blog-caption-shadow: 0 14px 32px rgba(36, 72, 90, 0.1);
+	--blog-cta-background: linear-gradient(135deg, #2C4E5E 0%, #3E7388 100%);
+	--blog-cta-shadow: 0 20px 48px rgba(36, 72, 90, 0.2);
+	--blog-cta-decoration-background: radial-gradient(circle, rgba(91, 157, 181, 0.32), rgba(91, 157, 181, 0));
+	--blog-cta-eyebrow: #D5E8EE;
+	--blog-primary-background: linear-gradient(135deg, #5B9DB5, #3E7388);
+	--blog-primary-shadow: 0 10px 24px rgba(36, 72, 90, 0.25);
+	--blog-primary-hover-background: linear-gradient(135deg, #6AADC4, #356678);
+	--blog-related-border: rgba(91, 157, 181, 0.22);
+	--blog-related-link-border: rgba(91, 157, 181, 0.22);
+}
+
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .bt-pk-xl {
+	background: var(--blog-primary-background);
+}
+
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .bt-pk-xl:hover {
+	background: var(--blog-primary-hover-background);
+}
+
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .faq-question:hover,
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .faq-item.active .faq-question {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .blog-section strong,
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .blog-lead strong {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .blog-nowrap {
+	white-space: nowrap;
+}
+
+.blog-page:where(.blog-theme-dusty-blue-5b9db5) .blog-section p a {
+	color: var(--blog-accent-dark);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
 /* 02. 記事全体の基本設定 */
 
 .blog-page {
