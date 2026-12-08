@@ -4,6 +4,7 @@ Updated: 2026-12-08
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 初対面NG話題ブログの作成と公開 | [20261208_CREATE_blog-ng-conversation.md](history/20261208_CREATE_blog-ng-conversation.md) |
 | CREATE | 自分へのご褒美ブログの作成と公開 | [20261208_CREATE_blog-self-reward.md](history/20261208_CREATE_blog-self-reward.md) |
 | CREATE | 体臭・口臭ブログの作成と公開 | [20261207_CREATE_blog-body-odor-bad-breath.md](history/20261207_CREATE_blog-body-odor-bad-breath.md) |
 | CREATE | 面接服装ブログの作成と公開 | [20261207_CREATE_blog-interview-outfit.md](history/20261207_CREATE_blog-interview-outfit.md) |
