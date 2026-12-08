@@ -9,10 +9,10 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: Category queue/classification documents and the three TSV children listed below
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-08T15:25:52+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-08T16:39:08+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: eb847ebdd6465a80c79dd6c6fc69a09301a6a18c
-> State fingerprint: sha256:f0d8cdb2b0697a80276fb2c659bb0a24db4ebbb382a9c5f9404af9bf7744c9c3
+> Commit: 47b01cd411497f34ecca58bfc8f8bf2fd084408d
+> State fingerprint: sha256:7a47b0a8be5fdccd0da4fb678afa424f5a7615ec9d58029e472e7dfdd6ceaf74
 > Population: Unique candidates: 241 / Text records: 241
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: READY=5 / BLOCKED=10 / EXISTING=226 / CONFLICT=0
