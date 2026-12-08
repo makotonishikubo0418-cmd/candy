@@ -4,6 +4,7 @@ Updated: 2026-12-08
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | 自分へのご褒美ブログの引用符修正 | [20261208_MODIFY_blog-self-reward-quote.md](history/20261208_MODIFY_blog-self-reward-quote.md) |
 | CREATE | 初対面NG話題ブログの作成と公開 | [20261208_CREATE_blog-ng-conversation.md](history/20261208_CREATE_blog-ng-conversation.md) |
 | CREATE | 自分へのご褒美ブログの作成と公開 | [20261208_CREATE_blog-self-reward.md](history/20261208_CREATE_blog-self-reward.md) |
 | CREATE | 体臭・口臭ブログの作成と公開 | [20261207_CREATE_blog-body-odor-bad-breath.md](history/20261207_CREATE_blog-body-odor-bad-breath.md) |
