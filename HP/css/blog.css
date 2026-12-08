@@ -5919,3 +5919,65 @@
 	text-decoration: underline;
 	text-underline-offset: 3px;
 }
+
+/* 01-xx. くすみオレンジ（#D98A50）：deep-pinkの基本レイアウトに重ねる配色（基準 #D98A50） */
+.blog-page:where(.blog-theme-dusty-orange-d98a50) {
+	--blog-accent: #D98A50;
+	--blog-accent-dark: #B56E38;
+	--blog-accent-deep: #7A4A24;
+	--blog-pale: #FBF6F0;
+	--blog-surface-soft: #FDF9F5;
+	--blog-border: rgba(217, 138, 80, 0.22);
+	--blog-shadow-sm: 0 10px 30px rgba(122, 74, 36, 0.07);
+	--blog-shadow-md: 0 18px 48px rgba(122, 74, 36, 0.12);
+	--blog-hero-background: #3E2C1E;
+	--blog-toc-background: linear-gradient(145deg, #FBF6F0 0%, #fff 76%);
+	--blog-heading-bar-background: var(--blog-accent);
+	--blog-callout-background: linear-gradient(135deg, #FBF6F0, #fff);
+	--blog-callout-bar-background: var(--blog-accent);
+	--blog-checklist-border: rgba(122, 74, 36, 0.08);
+	--blog-checklist-dot-shadow: 0 0 0 5px rgba(217, 138, 80, 0.1);
+	--blog-card-background: linear-gradient(180deg, #fff 0%, #fff 72%, #FDF9F5 100%);
+	--blog-card-bar-background: linear-gradient(90deg, var(--blog-accent), #E8C6A6);
+	--blog-card-text: #7A4A24;
+	--blog-photo-shadow: 0 20px 50px rgba(122, 74, 36, 0.15);
+	--blog-caption-text: #7A4A24;
+	--blog-caption-shadow: 0 14px 32px rgba(122, 74, 36, 0.1);
+	--blog-cta-background: linear-gradient(135deg, #7A4A24 0%, #B56E38 100%);
+	--blog-cta-shadow: 0 20px 48px rgba(122, 74, 36, 0.2);
+	--blog-cta-decoration-background: radial-gradient(circle, rgba(217, 138, 80, 0.28), rgba(217, 138, 80, 0));
+	--blog-cta-eyebrow: #F4E3D0;
+	--blog-primary-background: linear-gradient(135deg, #D98A50, #B56E38);
+	--blog-primary-shadow: 0 10px 24px rgba(122, 74, 36, 0.25);
+	--blog-primary-hover-background: linear-gradient(135deg, #E4A66C, #9C5E30);
+	--blog-related-border: rgba(217, 138, 80, 0.18);
+	--blog-related-link-border: rgba(217, 138, 80, 0.18);
+}
+
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .bt-pk-xl {
+	background: var(--blog-primary-background);
+}
+
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .bt-pk-xl:hover {
+	background: var(--blog-primary-hover-background);
+}
+
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .faq-question:hover,
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .faq-item.active .faq-question {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .blog-section strong,
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .blog-lead strong {
+	color: var(--blog-accent-dark);
+}
+
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .blog-nowrap {
+	white-space: nowrap;
+}
+
+.blog-page:where(.blog-theme-dusty-orange-d98a50) .blog-section p a {
+	color: var(--blog-accent-dark);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
