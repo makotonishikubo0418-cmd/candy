@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-07T18:55:44+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-07T19:51:41+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 11620fc3a5fc1f6dc8b3278f63f13dedfb982250
-> State fingerprint: sha256:94bd4bef0ded1ccb2553422d1ac0993612d169b0061ec5ce4b07b95778c82bcd
-> Population: Public PHP files: 358 / assets: 1091
+> Commit: e52e5d334bd5782647da0db117f5b512bedde60c
+> State fingerprint: sha256:917b265106085116bdac3a1cacfa29c5dc595cae95796a8346f313ab78085600
+> Population: Public PHP files: 359 / assets: 1096
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 969 |
+| .jpg | 974 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 368 |
+| HP/imgHtml/new_202601/blog | 373 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -320,6 +320,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:same-day-reservation | 2 | NONE | OK |
 | blog:seiso-girls | 4 | NONE | OK |
 | blog:seiso-personality | 4 | NONE | OK |
+| blog:self-reward | 5 | NONE | OK |
 | blog:shimei-change | 3 | NONE | OK |
 | blog:shimei-honshimei | 3 | NONE | OK |
 | blog:shimei-up-tips | 3 | NONE | OK |
