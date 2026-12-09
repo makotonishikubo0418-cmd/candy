@@ -4,6 +4,7 @@ Updated: 2026-12-09
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 姫予約ブログの作成と公開 | [20261209_CREATE_blog-hime-yoyaku.md](history/20261209_CREATE_blog-hime-yoyaku.md) |
 | CREATE | 愛嬌ブログの作成と公開 | [20261209_CREATE_blog-aikyo.md](history/20261209_CREATE_blog-aikyo.md) |
 | CREATE | 初めて電話する方へブログの作成と公開 | [20261209_CREATE_blog-first-phone-call.md](history/20261209_CREATE_blog-first-phone-call.md) |
 | CREATE | しつこいお客様への対応ブログの作成と公開 | [20261209_CREATE_blog-persistent-customer.md](history/20261209_CREATE_blog-persistent-customer.md) |
