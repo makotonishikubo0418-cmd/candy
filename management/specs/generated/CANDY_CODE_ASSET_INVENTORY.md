@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-09T15:45:00+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-09T15:57:16+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: ebc3f869cae051272b35c5af265ff27384997d43
-> State fingerprint: sha256:85060def23b628ef5e152489c9bef6ac721133425f757a5f99856c0f4721088c
-> Population: Public PHP files: 365 / assets: 1127
+> Commit: e80d2da75a69316fc3f630ca67dfe9f8693ef1fa
+> State fingerprint: sha256:039adf388a203e6b37f9bf94e385a54eec6b119bc54ba3d08eabf9c7885090bd
+> Population: Public PHP files: 366 / assets: 1132
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1005 |
+| .jpg | 1010 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 404 |
+| HP/imgHtml/new_202601/blog | 409 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -277,6 +277,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:high-level | 4 | NONE | OK |
 | blog:high-paying-jobs | 4 | NONE | OK |
 | blog:highly-sensitive-women | 5 | NONE | OK |
+| blog:hime-yoyaku | 5 | NONE | OK |
 | blog:honban | 3 | NONE | OK |
 | blog:hotel-comparison_1 | 3 | NONE | OK |
 | blog:idol-type | 5 | NONE | OK |
