@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | しつこいお客様への対応ブログの作成と公開 | [20261209_CREATE_blog-persistent-customer.md](history/20261209_CREATE_blog-persistent-customer.md) |
 | CREATE | ハイレベル女子3人ブログの作成と公開 | [20261208_CREATE_blog-high-level.md](history/20261208_CREATE_blog-high-level.md) |
 | CREATE | 面接を受けたら必ず働かないといけない？ブログの作成と公開 | [20261208_CREATE_blog-interview-no-obligation.md](history/20261208_CREATE_blog-interview-no-obligation.md) |
 | MODIFY | 自分へのご褒美ブログの引用符修正 | [20261208_MODIFY_blog-self-reward-quote.md](history/20261208_MODIFY_blog-self-reward-quote.md) |
