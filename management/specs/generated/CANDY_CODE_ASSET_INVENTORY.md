@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-09T13:11:09+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-09T14:50:05+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: ee0418d96b56c6c22b3f7125d3e218d89be6b87d
-> State fingerprint: sha256:bdcd762689b01c8ba25bc231f3b9386cfbd57f8dada70b1ea4a9ecdf04879b36
-> Population: Public PHP files: 364 / assets: 1122
+> Commit: c9a4aab60daafbabd27bdb9ee7be2788e03eefef
+> State fingerprint: sha256:c023e371e595da1a0e69367b44aed9b6426989e642d360c0c37c8b8e5296f3d8
+> Population: Public PHP files: 365 / assets: 1127
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1000 |
+| .jpg | 1005 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 399 |
+| HP/imgHtml/new_202601/blog | 404 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -239,6 +239,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:30s-40s-job | 3 | NONE | OK |
 | blog:3p-course | 7 | NONE | OK |
 | blog:40-questions | 5 | NONE | OK |
+| blog:aikyo | 5 | NONE | OK |
 | blog:autumn-winter-cuddle | 1 | NONE | OK |
 | blog:beautiful-cute | 5 | NONE | OK |
 | blog:beautiful-skin | 5 | NONE | OK |
