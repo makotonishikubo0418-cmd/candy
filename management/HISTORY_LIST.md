@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | お買い物プレゼンブログの作成と公開 | [20261210_CREATE_blog-shopping-presentation.md](history/20261210_CREATE_blog-shopping-presentation.md) |
 | CREATE | 姫予約ブログの作成と公開 | [20261209_CREATE_blog-hime-yoyaku.md](history/20261209_CREATE_blog-hime-yoyaku.md) |
 | CREATE | 愛嬌ブログの作成と公開 | [20261209_CREATE_blog-aikyo.md](history/20261209_CREATE_blog-aikyo.md) |
 | CREATE | 初めて電話する方へブログの作成と公開 | [20261209_CREATE_blog-first-phone-call.md](history/20261209_CREATE_blog-first-phone-call.md) |
