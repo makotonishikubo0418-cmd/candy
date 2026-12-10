@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-10T15:03:49+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-10T15:17:22+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 839fef4c68879acddeeba8a0497b06446e0154fe
-> State fingerprint: sha256:f06b953088d8cec3199a517c98ad027842717d9f60001631ece6f4d24f0e6003
-> Population: Public PHP files: 368 / assets: 1143
+> Commit: cb75a6e63f9c57f2e46d1d0c93e90b54600d2538
+> State fingerprint: sha256:accbd001be96937e674be6e3596c1fc5f0db604db30198cb01f4211dc05d0477
+> Population: Public PHP files: 369 / assets: 1148
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1021 |
+| .jpg | 1026 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 420 |
+| HP/imgHtml/new_202601/blog | 425 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -274,6 +274,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:gracoro-2026 | 5 | NONE | OK |
 | blog:haircolor-free | 2 | NONE | OK |
 | blog:healing-girls | 4 | NONE | OK |
+| blog:height-140cm | 5 | NONE | OK |
 | blog:high-income-salary | 2 | NONE | OK |
 | blog:high-level | 4 | NONE | OK |
 | blog:high-paying-jobs | 4 | NONE | OK |
