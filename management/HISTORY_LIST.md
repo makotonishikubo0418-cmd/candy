@@ -4,6 +4,7 @@ Updated: 2026-12-10
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 女性スタッフ相談ブログの作成と公開 | [20261210_CREATE_blog-female-staff.md](history/20261210_CREATE_blog-female-staff.md) |
 | CREATE | お買い物プレゼンブログの作成と公開 | [20261210_CREATE_blog-shopping-presentation.md](history/20261210_CREATE_blog-shopping-presentation.md) |
 | CREATE | 姫予約ブログの作成と公開 | [20261209_CREATE_blog-hime-yoyaku.md](history/20261209_CREATE_blog-hime-yoyaku.md) |
 | CREATE | 愛嬌ブログの作成と公開 | [20261209_CREATE_blog-aikyo.md](history/20261209_CREATE_blog-aikyo.md) |
