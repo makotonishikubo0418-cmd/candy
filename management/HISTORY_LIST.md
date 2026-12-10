@@ -4,6 +4,7 @@ Updated: 2026-12-10
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | お買い物プレゼンブログのフッター表示修正 | [20261210_MODIFY_blog-shopping-presentation-footer.md](history/20261210_MODIFY_blog-shopping-presentation-footer.md) |
 | MODIFY | お買い物プレゼンブログの誕生日注釈追加 | [20261210_MODIFY_blog-shopping-presentation-birthday.md](history/20261210_MODIFY_blog-shopping-presentation-birthday.md) |
 | CREATE | 未経験1ヶ月ブログの作成と公開 | [20261210_CREATE_blog-first-month.md](history/20261210_CREATE_blog-first-month.md) |
 | CREATE | 身長140cm台ブログの作成と公開 | [20261210_CREATE_blog-height-140cm.md](history/20261210_CREATE_blog-height-140cm.md) |
