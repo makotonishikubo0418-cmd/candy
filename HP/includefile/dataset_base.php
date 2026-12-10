@@ -1505,6 +1505,10 @@ switch ($hdir) {
 		include(INCLUDE_DIR . 'dataset_kagoshima-deliveryhealth-blog-hime-yoyaku.php');
 		break;
 
+	case 'kagoshima-deliveryhealth-blog-shopping-presentation.html':
+		include(INCLUDE_DIR . 'dataset_kagoshima-deliveryhealth-blog-shopping-presentation.php');
+		break;
+
 	case 'area.html':
 		include(INCLUDE_DIR . 'dataset_area.php');
 		break;
@@ -2685,6 +2689,7 @@ $source = str_replace('kagoshima-deliveryhealth-blog-persistent-customer.html', 
 $source = str_replace('kagoshima-deliveryhealth-blog-first-phone-call.html', 'kagoshima-deliveryhealth-blog-first-phone-call.php', $source);
 $source = str_replace('kagoshima-deliveryhealth-blog-aikyo.html', 'kagoshima-deliveryhealth-blog-aikyo.php', $source);
 $source = str_replace('kagoshima-deliveryhealth-blog-hime-yoyaku.html', 'kagoshima-deliveryhealth-blog-hime-yoyaku.php', $source);
+$source = str_replace('kagoshima-deliveryhealth-blog-shopping-presentation.html', 'kagoshima-deliveryhealth-blog-shopping-presentation.php', $source);
 $source = str_replace('area.html', 'area.php', $source);
 $source = str_replace('hotel.html', 'hotel.php', $source);
 $source = str_replace('blog.html', 'blog.php', $source);

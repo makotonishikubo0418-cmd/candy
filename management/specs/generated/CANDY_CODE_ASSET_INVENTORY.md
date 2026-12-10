@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-09T15:57:16+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-09T17:54:28+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: e80d2da75a69316fc3f630ca67dfe9f8693ef1fa
-> State fingerprint: sha256:039adf388a203e6b37f9bf94e385a54eec6b119bc54ba3d08eabf9c7885090bd
-> Population: Public PHP files: 366 / assets: 1132
+> Commit: 2a539f9c33dba531b395795364f3bd3becc71e67
+> State fingerprint: sha256:9bce1807cffb5b5442419f8a4c8123dfd8ec1a37b58f7a20b4473531cdbae14a
+> Population: Public PHP files: 367 / assets: 1138
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1010 |
+| .jpg | 1016 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 409 |
+| HP/imgHtml/new_202601/blog | 415 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -332,6 +332,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:shimei-honshimei | 3 | NONE | OK |
 | blog:shimei-up-tips | 3 | NONE | OK |
 | blog:shiroutogirl | 7 | NONE | OK |
+| blog:shopping-presentation | 6 | NONE | OK |
 | blog:short-time-job | 2 | NONE | OK |
 | blog:shy | 2 | NONE | OK |
 | blog:slendergirl | 7 | NONE | OK |
