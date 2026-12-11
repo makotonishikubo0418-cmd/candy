@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-10T19:01:39+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-11T14:49:06+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: d54ddae87a31e7390e31ee830098698134cc7926
-> State fingerprint: sha256:877c71985aad02a36b75c6a3f732ded73c6fa66b701013e046e3690c6ce75bc4
-> Population: Public PHP files: 371 / assets: 1160
+> Commit: 9c18080879dd4f8ab40ac127f16dc4eacf27885e
+> State fingerprint: sha256:39fb0ff907115ac2535d71d13163658c3f4979f0ae735746ffdf7fb174df130a
+> Population: Public PHP files: 372 / assets: 1165
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1038 |
+| .jpg | 1043 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 437 |
+| HP/imgHtml/new_202601/blog | 442 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -351,6 +351,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:trial-entry | 3 | NONE | OK |
 | blog:unique-skills-girls | 4 | NONE | OK |
 | blog:waiting-room-facilities | 4 | NONE | OK |
+| blog:waiting-time | 5 | NONE | OK |
 | blog:words-that-make-women-happy | 4 | NONE | OK |
 | blog:work-benefits | 5 | NONE | OK |
 | blog:work-clothes | 4 | NONE | OK |
