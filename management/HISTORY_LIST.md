@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-10
+Updated: 2026-12-11
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 香水ブログの作成と公開 | [20261211_CREATE_blog-perfume.md](history/20261211_CREATE_blog-perfume.md) |
 | MODIFY | お買い物プレゼンブログのフッター表示修正 | [20261210_MODIFY_blog-shopping-presentation-footer.md](history/20261210_MODIFY_blog-shopping-presentation-footer.md) |
 | MODIFY | お買い物プレゼンブログの誕生日注釈追加 | [20261210_MODIFY_blog-shopping-presentation-birthday.md](history/20261210_MODIFY_blog-shopping-presentation-birthday.md) |
 | CREATE | 未経験1ヶ月ブログの作成と公開 | [20261210_CREATE_blog-first-month.md](history/20261210_CREATE_blog-first-month.md) |
