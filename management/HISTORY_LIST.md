@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-11
+Updated: 2026-12-12
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 可愛いの違いブログの作成と公開 | [20261212_CREATE_blog-kawaii-difference.md](history/20261212_CREATE_blog-kawaii-difference.md) |
 | CREATE | 待機時間ブログの作成と公開 | [20261211_CREATE_blog-waiting-time.md](history/20261211_CREATE_blog-waiting-time.md) |
 | CREATE | 香水ブログの作成と公開 | [20261211_CREATE_blog-perfume.md](history/20261211_CREATE_blog-perfume.md) |
 | MODIFY | お買い物プレゼンブログのフッター表示修正 | [20261210_MODIFY_blog-shopping-presentation-footer.md](history/20261210_MODIFY_blog-shopping-presentation-footer.md) |

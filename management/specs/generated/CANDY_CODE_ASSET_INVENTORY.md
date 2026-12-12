@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-11T14:49:06+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-11T16:31:54+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 9c18080879dd4f8ab40ac127f16dc4eacf27885e
-> State fingerprint: sha256:39fb0ff907115ac2535d71d13163658c3f4979f0ae735746ffdf7fb174df130a
-> Population: Public PHP files: 372 / assets: 1165
+> Commit: 3f0f8dc85e5d5ffc42bc3a8e9431095b79c19789
+> State fingerprint: sha256:b6cba89d9aa34fe98e1030cc8b6b18e192288dc320757cd0280851dbb1925cbd
+> Population: Public PHP files: 373 / assets: 1171
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 1
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1043 |
+| .jpg | 1049 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 442 |
+| HP/imgHtml/new_202601/blog | 448 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -286,6 +286,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:idol-type | 5 | NONE | OK |
 | blog:interview-no-obligation | 6 | NONE | OK |
 | blog:interview-outfit | 5 | NONE | OK |
+| blog:kawaii-difference | 6 | NONE | OK |
 | blog:kiss | 3 | NONE | OK |
 | blog:kyonyu-girls | 5 | NONE | OK |
 | blog:late-night-job | 2 | NONE | OK |
