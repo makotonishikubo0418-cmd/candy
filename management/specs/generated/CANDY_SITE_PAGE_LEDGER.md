@@ -9,13 +9,13 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_SITE_PAGE_LEDGER.tsv`, stable structure specifications, and category specifications
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-12T13:04:12+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-12T13:52:47+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: bd7614c0cd924ba998116398f1cf311a5fa518a3
-> State fingerprint: sha256:aacb4e30d279939afd4e83beab37ed5ac43aeb02d5c7e4dee1a0332dc4a8c1ea
-> Population: Public PHP files: 375
+> Commit: bf702a2a9761718ec5b87c5a371efdcdef189dad
+> State fingerprint: sha256:a3b9a72574ad8dbcbdb52c19b7f5f169855a48af67365f9ceb83b7ee62ea036a
+> Population: Public PHP files: 376
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
-> Result: COMPLETE=370 / SPECIAL=5 (intentional=5, unreviewed=0)
+> Result: COMPLETE=371 / SPECIAL=5 (intentional=5, unreviewed=0)
 > Unverified scope: Production HTTP, database state, and external include targets
 
 The Markdown parent owns scope, provenance, and summary. The complete one-page-per-row population is in [CANDY_SITE_PAGE_LEDGER.tsv](CANDY_SITE_PAGE_LEDGER.tsv).
@@ -25,7 +25,7 @@ The Markdown parent owns scope, provenance, and summary. The complete one-page-p
 | category | pages |
 |---|---:|
 | area | 165 |
-| blog | 123 |
+| blog | 124 |
 | girls | 3 |
 | hotel | 72 |
 | other | 8 |
@@ -34,7 +34,7 @@ The Markdown parent owns scope, provenance, and summary. The complete one-page-p
 
 | structure | pages |
 |---|---:|
-| COMPLETE | 370 |
+| COMPLETE | 371 |
 | SPECIAL | 5 |
 
 | special classification | pages |
