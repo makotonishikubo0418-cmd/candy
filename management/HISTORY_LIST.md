@@ -4,6 +4,7 @@ Updated: 2026-12-12
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 年上の男性ブログの作成と公開 | [20261212_CREATE_blog-older-men.md](history/20261212_CREATE_blog-older-men.md) |
 | CREATE | お仕事とプライベートの切り替えブログの作成と公開 | [20261212_CREATE_blog-work-life-balance.md](history/20261212_CREATE_blog-work-life-balance.md) |
 | CREATE | モデル系美女ブログの作成と公開 | [20261212_CREATE_blog-model-girls.md](history/20261212_CREATE_blog-model-girls.md) |
 | CREATE | 胸キュン体験談ブログの作成と公開 | [20261212_CREATE_blog-munekyun.md](history/20261212_CREATE_blog-munekyun.md) |
