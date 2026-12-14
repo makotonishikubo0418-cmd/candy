@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-14T12:44:11+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-14T13:08:59+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: ffb3b20a345b3bba59239ec55bbc1c9390caddd8
-> State fingerprint: sha256:2523c886e0bf7eb917a09b78821d81adfed13d48b2fff153196328fc5b9848fd
-> Population: Public PHP files: 379 / assets: 1200
+> Commit: ff6c25a6589125bc7f43ff6f9833a1bcfed02f0a
+> State fingerprint: sha256:e1bdee2d2c08e01f76f975d1d955819595bd50016a3bd6f02c14ccc6debd7b85
+> Population: Public PHP files: 380 / assets: 1205
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 9
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1078 |
+| .jpg | 1083 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 477 |
+| HP/imgHtml/new_202601/blog | 482 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -314,6 +314,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:papakatsu-deliveryhealth | 3 | NONE | OK |
 | blog:peaceofmindsupport | 4 | NONE | OK |
 | blog:perfume | 6 | NONE | OK |
+| blog:period-health | 5 | NONE | OK |
 | blog:persistent-customer | 5 | NONE | OK |
 | blog:petitegirl | 7 | NONE | OK |
 | blog:photo-diary-charm | 3 | NONE | OK |
