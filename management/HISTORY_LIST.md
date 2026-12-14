@@ -4,6 +4,7 @@ Updated: 2026-12-14
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 面接お給料ブログの作成と公開 | [20261214_CREATE_blog-interview-salary.md](history/20261214_CREATE_blog-interview-salary.md) |
 | CREATE | 年末振り返りブログの作成と公開 | [20261214_CREATE_blog-year-end-2026.md](history/20261214_CREATE_blog-year-end-2026.md) |
 | CREATE | 女の子の選び方ブログの作成と公開 | [20261214_CREATE_blog-girl-choice-type.md](history/20261214_CREATE_blog-girl-choice-type.md) |
 | CREATE | 生理・体調不良ブログの作成と公開 | [20261214_CREATE_blog-period-health.md](history/20261214_CREATE_blog-period-health.md) |
