@@ -4,6 +4,7 @@ Updated: 2026-12-14
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | プロフィール写真非公開ブログの作成と公開 | [20261214_CREATE_blog-private-photo.md](history/20261214_CREATE_blog-private-photo.md) |
 | CREATE | 「分かりました！」ブログの作成と公開 | [20261214_CREATE_blog-asking-questions.md](history/20261214_CREATE_blog-asking-questions.md) |
 | CREATE | 年上の男性ブログの作成と公開 | [20261212_CREATE_blog-older-men.md](history/20261212_CREATE_blog-older-men.md) |
 | CREATE | お仕事とプライベートの切り替えブログの作成と公開 | [20261212_CREATE_blog-work-life-balance.md](history/20261212_CREATE_blog-work-life-balance.md) |
