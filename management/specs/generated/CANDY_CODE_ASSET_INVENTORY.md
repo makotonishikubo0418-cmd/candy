@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-14T13:08:59+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-14T13:49:54+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: ff6c25a6589125bc7f43ff6f9833a1bcfed02f0a
-> State fingerprint: sha256:e1bdee2d2c08e01f76f975d1d955819595bd50016a3bd6f02c14ccc6debd7b85
-> Population: Public PHP files: 380 / assets: 1205
+> Commit: cbdc439efea1118d4668bdcf02ef60a807ed3d11
+> State fingerprint: sha256:43aaef9dc9598141b97a375bea2641f75afdd993a7b876c47fbdab3f045317db
+> Population: Public PHP files: 381 / assets: 1210
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 9
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1083 |
+| .jpg | 1088 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 482 |
+| HP/imgHtml/new_202601/blog | 487 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -271,6 +271,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:fluffy-bust | 4 | NONE | OK |
 | blog:fun-conversation | 1 | NONE | OK |
 | blog:gap-moe | 4 | NONE | OK |
+| blog:girl-choice-type | 5 | NONE | OK |
 | blog:girl-choice | 3 | NONE | OK |
 | blog:glamourgirl | 7 | NONE | OK |
 | blog:gracoro-2026 | 5 | NONE | OK |
