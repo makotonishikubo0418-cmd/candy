@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-12T17:34:12+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-14T12:44:11+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: d82f0bdf0c0aa7634e4ae8771ca0fa2f9b81df30
-> State fingerprint: sha256:85f236c45d627f77a41e671b4e0cd7671039c7411a1d9ca4defff4ebbe9c97e7
-> Population: Public PHP files: 378 / assets: 1196
+> Commit: ffb3b20a345b3bba59239ec55bbc1c9390caddd8
+> State fingerprint: sha256:2523c886e0bf7eb917a09b78821d81adfed13d48b2fff153196328fc5b9848fd
+> Population: Public PHP files: 379 / assets: 1200
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 9
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1074 |
+| .jpg | 1078 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 473 |
+| HP/imgHtml/new_202601/blog | 477 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -325,6 +325,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:present | 5 | NONE | OK |
 | blog:price-comparison | 3 | NONE | OK |
 | blog:privacy-measures | 2 | NONE | OK |
+| blog:private-photo | 4 | NONE | OK |
 | blog:private-waiting-room | 3 | NONE | OK |
 | blog:profile-photo | 4 | NONE | OK |
 | blog:quit | 4 | NONE | OK |
