@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-12
+Updated: 2026-12-14
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 「分かりました！」ブログの作成と公開 | [20261214_CREATE_blog-asking-questions.md](history/20261214_CREATE_blog-asking-questions.md) |
 | CREATE | 年上の男性ブログの作成と公開 | [20261212_CREATE_blog-older-men.md](history/20261212_CREATE_blog-older-men.md) |
 | CREATE | お仕事とプライベートの切り替えブログの作成と公開 | [20261212_CREATE_blog-work-life-balance.md](history/20261212_CREATE_blog-work-life-balance.md) |
 | CREATE | モデル系美女ブログの作成と公開 | [20261212_CREATE_blog-model-girls.md](history/20261212_CREATE_blog-model-girls.md) |
