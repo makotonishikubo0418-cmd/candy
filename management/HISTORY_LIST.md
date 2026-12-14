@@ -4,6 +4,7 @@ Updated: 2026-12-14
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 女の子の選び方ブログの作成と公開 | [20261214_CREATE_blog-girl-choice-type.md](history/20261214_CREATE_blog-girl-choice-type.md) |
 | CREATE | 生理・体調不良ブログの作成と公開 | [20261214_CREATE_blog-period-health.md](history/20261214_CREATE_blog-period-health.md) |
 | CREATE | プロフィール写真非公開ブログの作成と公開 | [20261214_CREATE_blog-private-photo.md](history/20261214_CREATE_blog-private-photo.md) |
 | CREATE | 「分かりました！」ブログの作成と公開 | [20261214_CREATE_blog-asking-questions.md](history/20261214_CREATE_blog-asking-questions.md) |
