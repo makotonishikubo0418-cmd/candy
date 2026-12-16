@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-14
+Updated: 2026-12-16
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 口コミの書き方ブログの作成と公開 | [20261216_CREATE_blog-review-writing.md](history/20261216_CREATE_blog-review-writing.md) |
 | CREATE | 面接お給料ブログの作成と公開 | [20261214_CREATE_blog-interview-salary.md](history/20261214_CREATE_blog-interview-salary.md) |
 | CREATE | 年末振り返りブログの作成と公開 | [20261214_CREATE_blog-year-end-2026.md](history/20261214_CREATE_blog-year-end-2026.md) |
 | CREATE | 女の子の選び方ブログの作成と公開 | [20261214_CREATE_blog-girl-choice-type.md](history/20261214_CREATE_blog-girl-choice-type.md) |
