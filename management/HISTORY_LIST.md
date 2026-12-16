@@ -4,6 +4,7 @@ Updated: 2026-12-16
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 職場の人間関係ブログの作成と公開 | [20261216_CREATE_blog-workplace-relationships.md](history/20261216_CREATE_blog-workplace-relationships.md) |
 | CREATE | 色白美人ブログの作成と公開 | [20261216_CREATE_blog-fair-skin-girls.md](history/20261216_CREATE_blog-fair-skin-girls.md) |
 | CREATE | 自分は自分でいいブログの作成と公開 | [20261216_CREATE_blog-be-yourself.md](history/20261216_CREATE_blog-be-yourself.md) |
 | CREATE | 敬語とタメ口ブログの作成と公開 | [20261216_CREATE_blog-keigo-tameguchi.md](history/20261216_CREATE_blog-keigo-tameguchi.md) |
