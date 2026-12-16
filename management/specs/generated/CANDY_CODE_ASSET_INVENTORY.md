@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-16T14:21:27+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-16T14:50:40+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: fee4c29c466f55f0ac1b93cc8676e427877b38de
-> State fingerprint: sha256:2821cfd38def89d64dc24a58525e972b3ba585657b1b8547ca2c54619e2dbb62
-> Population: Public PHP files: 390 / assets: 1258
+> Commit: 1d0ef457ee4d4a3ec1957e54486e2f3d27c793f3
+> State fingerprint: sha256:04396775e7ae0a6800f19f104b7e8b5dca42ff39de5547ba5291fbce8d4681a8
+> Population: Public PHP files: 391 / assets: 1262
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1136 |
+| .jpg | 1140 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 535 |
+| HP/imgHtml/new_202601/blog | 539 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -252,6 +252,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:bijiri-girls | 5 | NONE | OK |
 | blog:bikyaku-girls | 5 | NONE | OK |
 | blog:black-long-hair | 5 | NONE | OK |
+| blog:blog-selection | 4 | NONE | OK |
 | blog:blowjob-review | 5 | NONE | OK |
 | blog:body-odor-bad-breath | 5 | NONE | OK |
 | blog:body-type | 4 | NONE | OK |
