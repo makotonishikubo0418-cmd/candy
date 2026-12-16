@@ -4,6 +4,7 @@ Updated: 2026-12-16
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 自分は自分でいいブログの作成と公開 | [20261216_CREATE_blog-be-yourself.md](history/20261216_CREATE_blog-be-yourself.md) |
 | CREATE | 敬語とタメ口ブログの作成と公開 | [20261216_CREATE_blog-keigo-tameguchi.md](history/20261216_CREATE_blog-keigo-tameguchi.md) |
 | CREATE | 出勤前ルーティンブログの作成と公開 | [20261216_CREATE_blog-before-work-routine.md](history/20261216_CREATE_blog-before-work-routine.md) |
 | CREATE | 口コミの書き方ブログの作成と公開 | [20261216_CREATE_blog-review-writing.md](history/20261216_CREATE_blog-review-writing.md) |
