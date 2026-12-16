@@ -9,13 +9,13 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-14T17:29:44+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-16T10:04:51+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 6737a5cb294f5fb4694bb445c1325e21221ccdcf
-> State fingerprint: sha256:f027682e84c3ca953f20adb0f025892db5771dc91ce78bc7d188c861f4e3256a
-> Population: Public PHP files: 384 / assets: 1226
+> Commit: 2123d79700bdafa571da48fa0d60346981621628
+> State fingerprint: sha256:fd0af74ab8399d3d583da7a3ca45d0b58301c701137d6b9cea372772e3958342
+> Population: Public PHP files: 385 / assets: 1233
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
-> Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 9
+> Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
 
 Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by [CANDY_CODE_REFERENCE_INVENTORY.md](CANDY_CODE_REFERENCE_INVENTORY.md).
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1104 |
+| .jpg | 1111 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 503 |
+| HP/imgHtml/new_202601/blog | 510 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -245,6 +245,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:beautiful-cute | 5 | NONE | OK |
 | blog:beautiful-skin | 5 | NONE | OK |
 | blog:bedtime-habit | 5 | NONE | OK |
+| blog:before-work-routine | 7 | NONE | OK |
 | blog:beginner-job | 3 | NONE | OK |
 | blog:beyond-photos | 4 | NONE | OK |
 | blog:bijiri-girls | 5 | NONE | OK |
@@ -511,12 +512,22 @@ These paths have confirmed management roles. They are not unreviewed publication
 
 | path | assessment |
 |---|---|
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_1.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_2.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_3.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_4.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_5.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_6.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-before-work-routine_7.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-older-men_1.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-older-men_2.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-older-men_3.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-older-men_4.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/imgHtml/new_202601/blog/kagoshima-deliveryhealth-blog-older-men_5.jpg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/imgHtml/new_202601/blog/staff-blog-template-placeholder.svg | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/includefile/dataset_kagoshima-deliveryhealth-blog-before-work-routine.php | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/includefile/dataset_kagoshima-deliveryhealth-blog-older-men.php | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/kagoshima-deliveryhealth-blog-before-work-routine.php | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/kagoshima-deliveryhealth-blog-older-men.php | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
+| HP/source/kagoshima-deliveryhealth-blog-before-work-routine.html | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |
 | HP/source/kagoshima-deliveryhealth-blog-older-men.html | Candidate based only on extension and name. MUST NOT be deleted before the owner decides. |

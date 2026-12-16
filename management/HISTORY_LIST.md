@@ -4,6 +4,7 @@ Updated: 2026-12-16
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 出勤前ルーティンブログの作成と公開 | [20261216_CREATE_blog-before-work-routine.md](history/20261216_CREATE_blog-before-work-routine.md) |
 | CREATE | 口コミの書き方ブログの作成と公開 | [20261216_CREATE_blog-review-writing.md](history/20261216_CREATE_blog-review-writing.md) |
 | CREATE | 面接お給料ブログの作成と公開 | [20261214_CREATE_blog-interview-salary.md](history/20261214_CREATE_blog-interview-salary.md) |
 | CREATE | 年末振り返りブログの作成と公開 | [20261214_CREATE_blog-year-end-2026.md](history/20261214_CREATE_blog-year-end-2026.md) |
