@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | クリスマス2026ブログの作成と公開 | [20261217_CREATE_blog-christmas-2026.md](history/20261217_CREATE_blog-christmas-2026.md) |
 | CREATE | ブログ判断材料記事の作成と公開 | [20261216_CREATE_blog-blog-selection.md](history/20261216_CREATE_blog-blog-selection.md) |
 | CREATE | 面白い男性と優しい男性ブログの作成と公開 | [20261216_CREATE_blog-funny-kind-men.md](history/20261216_CREATE_blog-funny-kind-men.md) |
 | CREATE | 職場の人間関係ブログの作成と公開 | [20261216_CREATE_blog-workplace-relationships.md](history/20261216_CREATE_blog-workplace-relationships.md) |
