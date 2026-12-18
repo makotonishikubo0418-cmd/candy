@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-16T15:23:02+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-17T16:26:04+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 7ce8272999811c63059d7553c37a62d17c024bfa
-> State fingerprint: sha256:632917698f32e1c5835db8bf6239329fe58888c7aba579cbecf588d1ee17af6c
-> Population: Public PHP files: 392 / assets: 1267
+> Commit: c80cd972b5b41196dcef1730e296715367cd7f8f
+> State fingerprint: sha256:4979f73c21521628bcfb45dfc7552f876cceff154065e53b419c3aec0ecb537a
+> Population: Public PHP files: 393 / assets: 1273
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1145 |
+| .jpg | 1151 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 544 |
+| HP/imgHtml/new_202601/blog | 550 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -306,6 +306,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:maimai-license-renewal | 4 | NONE | OK |
 | blog:maimai-profile | 3 | NONE | OK |
 | blog:making | 2 | NONE | OK |
+| blog:manager-hospital | 6 | NONE | OK |
 | blog:mens-esthe-comparison | 3 | NONE | OK |
 | blog:mens-hands | 3 | NONE | OK |
 | blog:model-girls | 4 | NONE | OK |
