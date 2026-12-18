@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-18T13:25:36+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-18T13:50:30+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: bda78854335708b3b83b8287fc5cc773fd51a944
-> State fingerprint: sha256:1a5875a9bb82f77bac27ef01c667d3cafd3540005b6cb799be730113d9776497
-> Population: Public PHP files: 395 / assets: 1282
+> Commit: 0fe0951cf8a53478ab40d1492c365bcf29d74af4
+> State fingerprint: sha256:f222006f64db5cf33a9735107fc713829c8ad389520b72accf069de1e304d771
+> Population: Public PHP files: 396 / assets: 1288
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1160 |
+| .jpg | 1166 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 559 |
+| HP/imgHtml/new_202601/blog | 565 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -293,6 +293,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:honban | 3 | NONE | OK |
 | blog:hotel-comparison_1 | 3 | NONE | OK |
 | blog:idol-type | 5 | NONE | OK |
+| blog:income-goal | 6 | NONE | OK |
 | blog:interview-no-obligation | 6 | NONE | OK |
 | blog:interview-outfit | 5 | NONE | OK |
 | blog:interview-salary | 6 | NONE | OK |
