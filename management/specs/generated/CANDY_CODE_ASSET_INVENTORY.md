@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-17T16:26:04+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-18T13:03:00+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: c80cd972b5b41196dcef1730e296715367cd7f8f
-> State fingerprint: sha256:4979f73c21521628bcfb45dfc7552f876cceff154065e53b419c3aec0ecb537a
-> Population: Public PHP files: 393 / assets: 1273
+> Commit: 92b12081272142aea0d4bc9a5e8594e64d4b7509
+> State fingerprint: sha256:96dbea60fcadbaac7f126298cff29a86be1574f2016019fb99818e43220bff29
+> Population: Public PHP files: 394 / assets: 1277
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1151 |
+| .jpg | 1155 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 550 |
+| HP/imgHtml/new_202601/blog | 554 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -374,6 +374,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:work-benefits | 5 | NONE | OK |
 | blog:work-clothes | 4 | NONE | OK |
 | blog:work-life-balance | 5 | NONE | OK |
+| blog:workplace-feedback | 4 | NONE | OK |
 | blog:workplace-relationships | 5 | NONE | OK |
 | blog:year-end-2026 | 5 | NONE | OK |
 | hotel:aquagardenhotelfukumaru | 6 | NONE | OK |
