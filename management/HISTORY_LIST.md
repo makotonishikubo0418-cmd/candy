@@ -4,6 +4,7 @@ Updated: 2026-12-18
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 職場の要望ブログの作成と公開 | [20261218_CREATE_blog-workplace-feedback.md](history/20261218_CREATE_blog-workplace-feedback.md) |
 | CREATE | 店長の病院騒動ブログの作成と公開 | [20261218_CREATE_blog-manager-hospital.md](history/20261218_CREATE_blog-manager-hospital.md) |
 | CREATE | クリスマス2026ブログの作成と公開 | [20261217_CREATE_blog-christmas-2026.md](history/20261217_CREATE_blog-christmas-2026.md) |
 | CREATE | ブログ判断材料記事の作成と公開 | [20261216_CREATE_blog-blog-selection.md](history/20261216_CREATE_blog-blog-selection.md) |
