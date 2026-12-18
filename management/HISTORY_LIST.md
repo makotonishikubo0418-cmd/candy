@@ -4,6 +4,7 @@ Updated: 2026-12-18
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 目標金額ブログの作成と公開 | [20261218_CREATE_blog-income-goal.md](history/20261218_CREATE_blog-income-goal.md) |
 | CREATE | ぱっちりお目めブログの作成と公開 | [20261218_CREATE_blog-big-eyes.md](history/20261218_CREATE_blog-big-eyes.md) |
 | CREATE | 職場の要望ブログの作成と公開 | [20261218_CREATE_blog-workplace-feedback.md](history/20261218_CREATE_blog-workplace-feedback.md) |
 | CREATE | 店長の病院騒動ブログの作成と公開 | [20261218_CREATE_blog-manager-hospital.md](history/20261218_CREATE_blog-manager-hospital.md) |
