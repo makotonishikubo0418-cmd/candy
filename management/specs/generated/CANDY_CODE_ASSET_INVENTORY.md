@@ -9,10 +9,10 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-23T09:52:04+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-23T10:45:25+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: bad655379fac23ef2499518d3418435d9150d1b6
-> State fingerprint: sha256:e662b40f91c340b5092a43986614b9242175c5c7910eb0839fa5a0a7db55097a
+> Commit: 2d7af895e3cb1d7ea2d6b277c0c3cac612533188
+> State fingerprint: sha256:4f854c1800822ceff67bddbb911dcd3e3132bac67c239bb6f10c0f518e457fe4
 > Population: Public PHP files: 401 / assets: 1317
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
