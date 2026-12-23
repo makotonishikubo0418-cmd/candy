@@ -4,6 +4,7 @@ Updated: 2026-12-23
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | 喜んでもらうことが大好き♡キャンディの女の子2名をご紹介！：更新と公開 | [20261223_MODIFY_blog-thoughtful-girls.md](history/20261223_MODIFY_blog-thoughtful-girls.md) |
 | CREATE | 喜んでもらうことが大好き♡キャンディの女の子2名をご紹介！：作成と公開 | [20261223_CREATE_blog-thoughtful-girls.md](history/20261223_CREATE_blog-thoughtful-girls.md) |
 | CREATE | 働く前に見てみたい！キャンディの待機室や設備の見学について♡：作成と公開 | [20261223_CREATE_blog-facility-tour.md](history/20261223_CREATE_blog-facility-tour.md) |
 | CREATE | 女性は男性の持ち物を見ている？ブランド物って気になるの？♡：作成と公開 | [20261223_CREATE_blog-mens-accessories.md](history/20261223_CREATE_blog-mens-accessories.md) |
