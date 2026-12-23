@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-23T13:19:01+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-23T13:30:40+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: b8fddec3db2a2fce0a68c84e6d1379bda2a49193
-> State fingerprint: sha256:76837c747185638acf691292df0ca5e0e6a7e200545a64a1918341cd225e5874
-> Population: Public PHP files: 404 / assets: 1334
+> Commit: 30f93cb47e2afcfb7d772a7cd63976137a5971a0
+> State fingerprint: sha256:73bb15758b1b3416345b9b6274fedf467da055011f1cdb1278cb77837c0c4c96
+> Population: Public PHP files: 405 / assets: 1339
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1212 |
+| .jpg | 1217 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 611 |
+| HP/imgHtml/new_202601/blog | 616 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -269,6 +269,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:dormitory | 4 | NONE | OK |
 | blog:double-work | 2 | NONE | OK |
 | blog:established-vs-new-shop | 3 | NONE | OK |
+| blog:facility-tour | 5 | NONE | OK |
 | blog:fair-skin-girls | 5 | NONE | OK |
 | blog:female-staff | 5 | NONE | OK |
 | blog:first-day | 4 | NONE | OK |
