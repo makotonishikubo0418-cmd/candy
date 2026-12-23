@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-23T10:45:25+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-23T11:11:41+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 2d7af895e3cb1d7ea2d6b277c0c3cac612533188
-> State fingerprint: sha256:4f854c1800822ceff67bddbb911dcd3e3132bac67c239bb6f10c0f518e457fe4
-> Population: Public PHP files: 401 / assets: 1317
+> Commit: 1ea085a77b80de4297bbe22011ae583ed659ae77
+> State fingerprint: sha256:24965dbefa8485cb3d1d827df10f9a59730a381adb29df8d8c797eedb5821255
+> Population: Public PHP files: 402 / assets: 1324
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1195 |
+| .jpg | 1202 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 594 |
+| HP/imgHtml/new_202601/blog | 601 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -308,6 +308,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:local-vs-away | 4 | NONE | OK |
 | blog:long-term-employment | 4 | NONE | OK |
 | blog:m-girls | 4 | NONE | OK |
+| blog:maimai-birthday-2026 | 7 | NONE | OK |
 | blog:maimai-license-renewal | 4 | NONE | OK |
 | blog:maimai-profile | 3 | NONE | OK |
 | blog:making | 2 | NONE | OK |

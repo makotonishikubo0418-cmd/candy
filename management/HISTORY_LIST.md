@@ -4,6 +4,7 @@ Updated: 2026-12-23
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | あれだけ宣伝したお誕生日、その結果は！？🤣：作成と公開 | [20261223_CREATE_blog-maimai-birthday-2026.md](history/20261223_CREATE_blog-maimai-birthday-2026.md) |
 | MODIFY | 5人、5色の透明感。それぞれに輝く魅力♡：更新と公開 | [20261223_MODIFY_blog-transparency-girls.md](history/20261223_MODIFY_blog-transparency-girls.md) |
 | CREATE | 5人の透明感ブログの作成と公開 | [20261223_CREATE_blog-transparency-girls.md](history/20261223_CREATE_blog-transparency-girls.md) |
 | CREATE | 収入と時間ブログの作成と公開 | [20261219_CREATE_blog-income-vs-time.md](history/20261219_CREATE_blog-income-vs-time.md) |
