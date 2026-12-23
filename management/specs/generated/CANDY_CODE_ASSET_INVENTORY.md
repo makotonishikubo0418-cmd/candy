@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-19T10:13:40+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-23T09:52:04+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 7217c46ad442e16c46f1f95d736356aabcd7bd66
-> State fingerprint: sha256:d85b28d520850c98b0b903a71407029086103f84d6e56d61b9ed4bdcc0a96194
-> Population: Public PHP files: 400 / assets: 1312
+> Commit: bad655379fac23ef2499518d3418435d9150d1b6
+> State fingerprint: sha256:e662b40f91c340b5092a43986614b9242175c5c7910eb0839fa5a0a7db55097a
+> Population: Public PHP files: 401 / assets: 1317
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1190 |
+| .jpg | 1195 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 589 |
+| HP/imgHtml/new_202601/blog | 594 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -372,6 +372,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:telling-friends | 4 | NONE | OK |
 | blog:tokyo-souvenir | 3 | NONE | OK |
 | blog:transferfromanothershop | 3 | NONE | OK |
+| blog:transparency-girls | 5 | NONE | OK |
 | blog:trial-entry | 3 | NONE | OK |
 | blog:unique-skills-girls | 4 | NONE | OK |
 | blog:waiting-room-facilities | 4 | NONE | OK |
