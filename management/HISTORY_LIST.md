@@ -4,6 +4,7 @@ Updated: 2026-12-23
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 女性は男性の持ち物を見ている？ブランド物って気になるの？♡：作成と公開 | [20261223_CREATE_blog-mens-accessories.md](history/20261223_CREATE_blog-mens-accessories.md) |
 | CREATE | 「新人」の看板が外れたら?キャンディの新人期間終了後のサポート事情♡：作成と公開 | [20261223_CREATE_blog-newcomer-support.md](history/20261223_CREATE_blog-newcomer-support.md) |
 | CREATE | あれだけ宣伝したお誕生日、その結果は！？🤣：作成と公開 | [20261223_CREATE_blog-maimai-birthday-2026.md](history/20261223_CREATE_blog-maimai-birthday-2026.md) |
 | MODIFY | 5人、5色の透明感。それぞれに輝く魅力♡：更新と公開 | [20261223_MODIFY_blog-transparency-girls.md](history/20261223_MODIFY_blog-transparency-girls.md) |
