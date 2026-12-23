@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-23T11:11:41+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-23T11:27:52+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 1ea085a77b80de4297bbe22011ae583ed659ae77
-> State fingerprint: sha256:24965dbefa8485cb3d1d827df10f9a59730a381adb29df8d8c797eedb5821255
-> Population: Public PHP files: 402 / assets: 1324
+> Commit: 654952fc7065889df8ebd959a64b20b31d02a773
+> State fingerprint: sha256:00a7e484b4fd908db26c832c58339bdc05f469bb926c6cdea322bc8553b348b7
+> Population: Public PHP files: 403 / assets: 1330
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1202 |
+| .jpg | 1208 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 601 |
+| HP/imgHtml/new_202601/blog | 607 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -320,6 +320,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:muchimuchigirl | 5 | NONE | OK |
 | blog:munekyun | 5 | NONE | OK |
 | blog:new-year-work | 4 | NONE | OK |
+| blog:newcomer-support | 6 | NONE | OK |
 | blog:newcomer-veteran | 2 | NONE | OK |
 | blog:ng-conversation | 6 | NONE | OK |
 | blog:nightwork-style | 2 | NONE | OK |
