@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -13,6 +14,7 @@ import time
 import xml.etree.ElementTree as ET
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError
@@ -287,6 +289,29 @@ def validate_public_seo_page(
     return issues, title, canonical
 
 
+@lru_cache(maxsize=1)
+def github_token() -> str:
+    """Return the GitHub login already saved for Git, or "" when there is none. Never print it."""
+    environment = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
+    try:
+        result = subprocess.run(
+            ["git", "credential", "fill"],
+            input="protocol=https\nhost=github.com\n\n",
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=environment,
+            timeout=20,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+    if result.returncode != 0:
+        return ""
+    values = dict(line.split("=", 1) for line in result.stdout.splitlines() if "=" in line)
+    return values.get("password", "")
+
+
 def read_json(url: str) -> dict:
     gh = shutil.which("gh")
     if gh:
@@ -306,6 +331,10 @@ def read_json(url: str) -> dict:
             "User-Agent": USER_AGENT,
         },
     )
+    token = github_token() if url.startswith("https://api.github.com/") else ""
+    if token:
+        # Unredirected: the login is never forwarded to another address.
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
     with urlopen(request, timeout=20) as response:
         return json.load(response)
 
