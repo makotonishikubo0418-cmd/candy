@@ -5108,6 +5108,48 @@
 	text-decoration: none;
 }
 
+/* LINEでの応募・お問い合わせボタン（本文中・中央揃え） */
+.blog-page .blog-line-action {
+	margin: 32px 0;
+	text-align: center;
+}
+
+.blog-page .blog-line-button {
+	display: inline-block;
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 16px 36px;
+	color: #fff;
+	background: #06C755;
+	border-radius: 999px;
+	font-size: 18px;
+	font-weight: bold;
+	line-height: 1.5;
+	text-align: center;
+	text-decoration: none;
+}
+
+.blog-page .blog-line-button:hover {
+	color: #fff;
+	background: #05B34C;
+	text-decoration: none;
+}
+
+/* 例文・引用の枠 */
+.blog-page .blog-quote {
+	margin: 16px 0 32px;
+	padding: 20px 24px;
+	background: var(--blog-callout-background);
+	border: 1px solid var(--blog-border);
+	border-left: 5px solid var(--blog-accent);
+	border-radius: 12px;
+}
+
+.blog-page .blog-section .blog-quote p {
+	margin: 0;
+	padding: 0;
+}
+
 .blog-page:where(.blog-theme-pink) .blog-cta-link.is-primary,
 .blog-page :where(.blog-cta.blog-theme-pink) .blog-cta-link.is-primary {
 	color: var(--blog-primary-text);
