@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-23T13:40:48+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-24T15:07:56+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: a7c3b5dcce8521bddedb59a8e587f3e743e44601
-> State fingerprint: sha256:2c43b570811b9ed1a9dc0fb579bb066d16d9bb1ad8df858af27404022390a46c
-> Population: Public PHP files: 406 / assets: 1345
+> Commit: 292a1081de0abb779ab662ffcfef987115f48ec3
+> State fingerprint: sha256:dd1bbae91a622ffd4b87d4b8e7428f5b9f3b64cae1c9540fc2f785674da57212
+> Population: Public PHP files: 407 / assets: 1350
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1223 |
+| .jpg | 1228 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 622 |
+| HP/imgHtml/new_202601/blog | 627 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -306,6 +306,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:kiss | 3 | NONE | OK |
 | blog:kyonyu-girls | 5 | NONE | OK |
 | blog:late-night-job | 2 | NONE | OK |
+| blog:line-application | 5 | NONE | OK |
 | blog:local-vs-away | 4 | NONE | OK |
 | blog:long-term-employment | 4 | NONE | OK |
 | blog:m-girls | 4 | NONE | OK |
