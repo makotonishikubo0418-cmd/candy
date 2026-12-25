@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-24
+Updated: 2026-12-25
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 鹿児島のデリヘル「キャンディ」の初回割引は？指名・料金・利用条件を解説！：作成と公開 | [20261225_CREATE_blog-first-discount.md](history/20261225_CREATE_blog-first-discount.md) |
 | CREATE | 鹿児島のデリヘル求人は電話なしで応募できる？キャンディのLINE応募方法をご紹介♡：作成と公開 | [20261224_CREATE_blog-line-application.md](history/20261224_CREATE_blog-line-application.md) |
 | MODIFY | 喜んでもらうことが大好き♡キャンディの女の子2名をご紹介！：更新と公開 | [20261223_MODIFY_blog-thoughtful-girls.md](history/20261223_MODIFY_blog-thoughtful-girls.md) |
 | CREATE | 喜んでもらうことが大好き♡キャンディの女の子2名をご紹介！：作成と公開 | [20261223_CREATE_blog-thoughtful-girls.md](history/20261223_CREATE_blog-thoughtful-girls.md) |

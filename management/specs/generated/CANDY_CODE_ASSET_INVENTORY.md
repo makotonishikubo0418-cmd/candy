@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-24T15:07:56+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-25T12:05:19+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 292a1081de0abb779ab662ffcfef987115f48ec3
-> State fingerprint: sha256:dd1bbae91a622ffd4b87d4b8e7428f5b9f3b64cae1c9540fc2f785674da57212
-> Population: Public PHP files: 407 / assets: 1350
+> Commit: 821256183c4a47ea2803cd44e40e172eab932ed8
+> State fingerprint: sha256:64551b10c90957678ce05fcb143cd0c083dbe12398570a2e39a6438d10dc809f
+> Population: Public PHP files: 408 / assets: 1355
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1228 |
+| .jpg | 1233 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 627 |
+| HP/imgHtml/new_202601/blog | 632 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -273,6 +273,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:fair-skin-girls | 5 | NONE | OK |
 | blog:female-staff | 5 | NONE | OK |
 | blog:first-day | 4 | NONE | OK |
+| blog:first-discount | 5 | NONE | OK |
 | blog:first-impression | 2 | NONE | OK |
 | blog:first-month | 6 | NONE | OK |
 | blog:first-phone-call | 5 | NONE | OK |
