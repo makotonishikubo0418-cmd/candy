@@ -9,10 +9,10 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_SEO_STATUS.tsv` and `../CANDY_SEO_SPEC.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-25T12:05:19+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-25T12:09:49+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 821256183c4a47ea2803cd44e40e172eab932ed8
-> State fingerprint: sha256:64551b10c90957678ce05fcb143cd0c083dbe12398570a2e39a6438d10dc809f
+> Commit: 9ea499d43520cca5d812e121ef9ecdfd1e80ecdc
+> State fingerprint: sha256:38d530b97132560585f6222cdef6018b6936d93552a3638d4744b0bc9c629a5e
 > Population: Pages: 408
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: OK=402 / ISSUE=6 / UNVERIFIED=0
