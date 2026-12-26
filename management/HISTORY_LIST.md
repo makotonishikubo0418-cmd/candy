@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 鹿児島デリヘルの体験入店に必要な持ち物は？身分証明書や服装について解説♡：作成と公開 | [20261226_CREATE_blog-trial-entry-items.md](history/20261226_CREATE_blog-trial-entry-items.md) |
 | MODIFY | 鹿児島のデリヘル「キャンディ」の初回割引は？指名・料金・利用条件を解説！：更新と公開 | [20261225_MODIFY_blog-first-discount.md](history/20261225_MODIFY_blog-first-discount.md) |
 | CREATE | 鹿児島のデリヘル「キャンディ」の初回割引は？指名・料金・利用条件を解説！：作成と公開 | [20261225_CREATE_blog-first-discount.md](history/20261225_CREATE_blog-first-discount.md) |
 | CREATE | 鹿児島のデリヘル求人は電話なしで応募できる？キャンディのLINE応募方法をご紹介♡：作成と公開 | [20261224_CREATE_blog-line-application.md](history/20261224_CREATE_blog-line-application.md) |
