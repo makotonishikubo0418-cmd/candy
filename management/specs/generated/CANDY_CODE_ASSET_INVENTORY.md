@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-26T12:58:12+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-28T12:46:15+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: b45215d3a1158a4420bb2999ba9968776af24b6c
-> State fingerprint: sha256:4f0e84dccd766db96f2f01decd5f78b9434e8148a32d56ade2a3f03f61190436
-> Population: Public PHP files: 409 / assets: 1361
+> Commit: c754c64d180f3e2a3eab94f57fae5b6e31cf98a1
+> State fingerprint: sha256:36342ad190ff66929c47d508414d945c9dac1bf07660276a2145f88645e450f7
+> Population: Public PHP files: 410 / assets: 1366
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1239 |
+| .jpg | 1244 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 638 |
+| HP/imgHtml/new_202601/blog | 643 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -278,6 +278,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:first-month | 6 | NONE | OK |
 | blog:first-phone-call | 5 | NONE | OK |
 | blog:fluffy-bust | 4 | NONE | OK |
+| blog:free-shimei | 5 | NONE | OK |
 | blog:fun-conversation | 1 | NONE | OK |
 | blog:funny-kind-men | 5 | NONE | OK |
 | blog:gap-moe | 4 | NONE | OK |
