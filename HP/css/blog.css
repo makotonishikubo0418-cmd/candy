@@ -4579,6 +4579,13 @@
 	background: var(--blog-surface-soft);
 }
 
+/* 2列目に説明文を入れる表（blog-table-spacious と併用） */
+.blog-page .blog-table-spacious.blog-table-text th + th,
+.blog-page .blog-table-spacious.blog-table-text td + td {
+	width: 64%;
+	text-align: left;
+}
+
 /* 07. アクセント（横長の強調枠） */
 
 .blog-page .blog-callout {
