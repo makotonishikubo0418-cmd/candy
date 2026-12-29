@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 鹿児島のデリヘルは予算2万円で利用できる？ホテル代や追加料金も含めて解説！：作成と公開 | [20261230_CREATE_blog-budget-20000.md](history/20261230_CREATE_blog-budget-20000.md) |
 | CREATE | デリヘルの面接は友達と一緒でも大丈夫？鹿児島キャンディがお答えします♡：作成と公開 | [20261229_CREATE_blog-interview-with-friends.md](history/20261229_CREATE_blog-interview-with-friends.md) |
 | CREATE | 鹿児島デリヘルのフリーとは？指名なしでも希望は伝えられる？キャンディが解説！：作成と公開 | [20261228_CREATE_blog-free-shimei.md](history/20261228_CREATE_blog-free-shimei.md) |
 | CREATE | 鹿児島デリヘルの体験入店に必要な持ち物は？身分証明書や服装について解説♡：作成と公開 | [20261226_CREATE_blog-trial-entry-items.md](history/20261226_CREATE_blog-trial-entry-items.md) |

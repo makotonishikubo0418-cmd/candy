@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-29T09:50:06+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-30T05:48:07+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: 3a71765d507e8bb3bc69712474bb1febac704f29
-> State fingerprint: sha256:cc04ee22a711bcc4ef4057fd8abfd7024599e9d0585a08828a00eef053d8c496
-> Population: Public PHP files: 411 / assets: 1372
+> Commit: 6a20da6e486cc8f583ff1d33a9eadffb305341ed
+> State fingerprint: sha256:639f24016b1370dad5df593d952a92d09e7a56aab1e86c33688570ab8be8fa51
+> Population: Public PHP files: 412 / assets: 1378
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1250 |
+| .jpg | 1256 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 649 |
+| HP/imgHtml/new_202601/blog | 655 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -257,6 +257,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:blowjob-review | 5 | NONE | OK |
 | blog:body-odor-bad-breath | 5 | NONE | OK |
 | blog:body-type | 4 | NONE | OK |
+| blog:budget-20000 | 6 | NONE | OK |
 | blog:candy_dominant_girls | 3 | NONE | OK |
 | blog:christmas-2026 | 5 | NONE | OK |
 | blog:compliment | 4 | NONE | OK |
