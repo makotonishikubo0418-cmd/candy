@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2026-12-28T12:46:15+09:00 (reproducible generation baseline)
+> Generated at: 2026-12-29T09:50:06+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: c754c64d180f3e2a3eab94f57fae5b6e31cf98a1
-> State fingerprint: sha256:36342ad190ff66929c47d508414d945c9dac1bf07660276a2145f88645e450f7
-> Population: Public PHP files: 410 / assets: 1366
+> Commit: 3a71765d507e8bb3bc69712474bb1febac704f29
+> State fingerprint: sha256:cc04ee22a711bcc4ef4057fd8abfd7024599e9d0585a08828a00eef053d8c496
+> Population: Public PHP files: 411 / assets: 1372
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1244 |
+| .jpg | 1250 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 643 |
+| HP/imgHtml/new_202601/blog | 649 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -302,6 +302,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:interview-no-obligation | 6 | NONE | OK |
 | blog:interview-outfit | 5 | NONE | OK |
 | blog:interview-salary | 6 | NONE | OK |
+| blog:interview-with-friends | 6 | NONE | OK |
 | blog:job-checkpoints | 7 | NONE | OK |
 | blog:kawaii-difference | 6 | NONE | OK |
 | blog:keigo-tameguchi | 5 | NONE | OK |
