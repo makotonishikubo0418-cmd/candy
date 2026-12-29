@@ -4586,6 +4586,13 @@
 	text-align: left;
 }
 
+/* 3列を同じ幅にする表（blog-table-spacious と併用） */
+.blog-page .blog-table-spacious.blog-table-even th,
+.blog-page .blog-table-spacious.blog-table-even td {
+	width: 33.33%;
+	text-align: center;
+}
+
 /* 07. アクセント（横長の強調枠） */
 
 .blog-page .blog-callout {
