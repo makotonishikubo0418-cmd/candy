@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 鹿児島のデリヘル求人はホテルのみでも働ける？自宅派遣が不安な女性へ♡：作成と公開 | [20261231_CREATE_blog-hotel-only-job.md](history/20261231_CREATE_blog-hotel-only-job.md) |
 | CREATE | 鹿児島のデリヘルは予算2万円で利用できる？ホテル代や追加料金も含めて解説！：作成と公開 | [20261230_CREATE_blog-budget-20000.md](history/20261230_CREATE_blog-budget-20000.md) |
 | CREATE | デリヘルの面接は友達と一緒でも大丈夫？鹿児島キャンディがお答えします♡：作成と公開 | [20261229_CREATE_blog-interview-with-friends.md](history/20261229_CREATE_blog-interview-with-friends.md) |
 | CREATE | 鹿児島デリヘルのフリーとは？指名なしでも希望は伝えられる？キャンディが解説！：作成と公開 | [20261228_CREATE_blog-free-shimei.md](history/20261228_CREATE_blog-free-shimei.md) |
