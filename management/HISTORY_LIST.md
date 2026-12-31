@@ -1,9 +1,10 @@
 # Candy 履歴一覧
 
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 | Type | Title | History |
 |---|---|---|
+| CREATE | 謹賀新年 2027｜鹿児島キャンディより新年のご挨拶：作成と公開 | [20270101_CREATE_blog-new-year-2027.md](history/20270101_CREATE_blog-new-year-2027.md) |
 | CREATE | 鹿児島のデリヘル求人はホテルのみでも働ける？自宅派遣が不安な女性へ♡：作成と公開 | [20261231_CREATE_blog-hotel-only-job.md](history/20261231_CREATE_blog-hotel-only-job.md) |
 | CREATE | 鹿児島のデリヘルは予算2万円で利用できる？ホテル代や追加料金も含めて解説！：作成と公開 | [20261230_CREATE_blog-budget-20000.md](history/20261230_CREATE_blog-budget-20000.md) |
 | CREATE | デリヘルの面接は友達と一緒でも大丈夫？鹿児島キャンディがお答えします♡：作成と公開 | [20261229_CREATE_blog-interview-with-friends.md](history/20261229_CREATE_blog-interview-with-friends.md) |
