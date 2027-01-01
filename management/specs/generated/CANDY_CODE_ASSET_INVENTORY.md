@@ -9,11 +9,11 @@
 > Source of Truth Responsibility: Deterministic current-state view; actual repository files are the underlying source
 > Related Documents: `CANDY_CODE_REFERENCE_INVENTORY.md` and `../CANDY_CODE_FILE_STRUCTURE.md`
 > Related Implementation Files: `management/scripts/candy_site_state.py`, `management/scripts/candy_site_state_render.py`, and the actual files represented by this output
-> Generated at: 2027-01-01T00:12:51+09:00 (reproducible generation baseline)
+> Generated at: 2027-01-02T07:42:28+09:00 (reproducible generation baseline)
 > Branch: main
-> Commit: c65af90ac634a22065121da07608955ff15e0c4b
-> State fingerprint: sha256:1584c743a200323269ffd332df85199b078a6e52303d2e9e3224d8c6f2d2f44f
-> Population: Public PHP files: 414 / assets: 1385
+> Commit: 0697c7785c999e3dc8d3860c88b997cdfdbe371c
+> State fingerprint: sha256:9b6d7d33dbc021b7622681cc80ccb7708b0cce996073dec8d571e78327172737
+> Population: Public PHP files: 415 / assets: 1391
 > Generator: `management/scripts/candy_site_state.py` with `management/scripts/candy_site_state_render.py`
 > Result: Missing references: 0 / template placeholders: 3 / required same-content groups: 3 / duplicate candidates: 1 / publication candidates: 19
 > Unverified scope: Runtime-generated references, database-derived references, external URLs, and log contents
@@ -29,7 +29,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | .css | 17 |
 | .eot | 14 |
 | .gif | 5 |
-| .jpg | 1263 |
+| .jpg | 1269 |
 | .js | 12 |
 | .mp4 | 2 |
 | .png | 31 |
@@ -52,7 +52,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | HP/imgHtml/new_202601 | 10 |
 | HP/imgHtml/new_202601/area | 328 |
 | HP/imgHtml/new_202601/banner | 24 |
-| HP/imgHtml/new_202601/blog | 662 |
+| HP/imgHtml/new_202601/blog | 668 |
 | HP/imgHtml/new_202601/girl | 66 |
 | HP/imgHtml/new_202601/hotel | 142 |
 | HP/imgHtml/new_202601/shop | 22 |
@@ -325,6 +325,7 @@ Detailed public PHP, shared PHP, CSS, and JavaScript relationships are owned by 
 | blog:mens-esthe-comparison | 3 | NONE | OK |
 | blog:mens-hands | 3 | NONE | OK |
 | blog:model-girls | 4 | NONE | OK |
+| blog:morning-checkout | 6 | NONE | OK |
 | blog:muchimuchigirl | 5 | NONE | OK |
 | blog:munekyun | 5 | NONE | OK |
 | blog:new-year-2027 | 1 | NONE | OK |
