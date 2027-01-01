@@ -2975,7 +2975,8 @@ if($data1['00010601'] > 0){
 // お気に入り数の置換処理
 $favcast = array();
 if(isset($_COOKIE["candyfav"])){
-	$favcast = explode(',', urldecode($_COOKIE["candyfav"]));
+	// Cookieは利用者が書き換えられるため、数字だけのIDに限定する（SQLインジェクション対策）
+	$favcast = array_values(array_unique(array_filter(explode(',', urldecode((string)$_COOKIE["candyfav"])), 'ctype_digit')));
 }
 $HpgCoder->Converted = str_replace('____fCount____', count($favcast), $HpgCoder->Converted);
 
@@ -2989,23 +2990,20 @@ if(count($favcast) > 0){
 	$current_time = date('H:i');
 	
 	// お気に入り登録の女の子の出勤状況をチェック
-	foreach($favcast as $girl_id) {
-		$QUERY = "SELECT COUNT(*) as count FROM girls_schedule";
-		$QUERY .= " WHERE club_id = '" . CLUBID . "'";
-		$QUERY .= " AND girls_id = '" . $girl_id . "'";
-		$QUERY .= " AND year = '" . date('Y') . "'";
-		$QUERY .= " AND month = '" . date('n') . "'";
-		$QUERY .= " AND day = '" . date('j') . "'";
-		$QUERY .= " AND (type = '0' || type = '1')"; // 出勤予定または出勤済
-		$QUERY .= " AND status = '1'";
-		
-		$RESULT = $Database->Query($QUERY);
-		if($RESULT !== false) {
-			$row = $Database->Fetch_Array($RESULT);
-			if($row['count'] > 0) {
-				$workingGirlsCount++;
-			}
-		}
+	// 人数分の問い合わせを1回にまとめる（$favcastは上で数字だけに限定済み）
+	$QUERY = "SELECT COUNT(DISTINCT girls_id) as count FROM girls_schedule";
+	$QUERY .= " WHERE club_id = '" . CLUBID . "'";
+	$QUERY .= " AND girls_id IN ('" . implode("','", $favcast) . "')";
+	$QUERY .= " AND year = '" . date('Y') . "'";
+	$QUERY .= " AND month = '" . date('n') . "'";
+	$QUERY .= " AND day = '" . date('j') . "'";
+	$QUERY .= " AND (type = '0' || type = '1')"; // 出勤予定または出勤済
+	$QUERY .= " AND status = '1'";
+
+	$RESULT = $Database->Query($QUERY);
+	if($RESULT !== false) {
+		$row = $Database->Fetch_Array($RESULT);
+		$workingGirlsCount = (int)$row['count'];
 	}
 	
 	// 実際に出勤している女の子がいる場合のみ表示
@@ -3038,11 +3036,14 @@ if (defined('MEMBER_SITE_INTEGRATION_ENABLED') && MEMBER_SITE_INTEGRATION_ENABLE
 		'<li><a href="./member_login.php"$1>ログイン</a></li><li><a href="./member_mypage.php"$1>マイページ</a></li>',
 		$HpgCoder->Converted
 	);
-	if (($hdir === 'girls.html' || $hdir === 'pc/girls.html' || $hdir === 's/girls.html') && isset($gid) && (int)$gid > 0) {
-		$favBridge = '<script>window.MEMBER_FAVORITE_GIRLS_ID=' . (int)$gid . ';</script>'
-			. '<script src="./js/member_favorite.js" defer></script>';
-		$HpgCoder->Converted = str_replace('</body>', $favBridge . '</body>', $HpgCoder->Converted);
-	}
+}
+// 女の子ページの登録を会員のお気に入りにもつなぐ。ログインのCookieがある時だけ読み込み、未ログインの出力は変えない
+if (($hdir === 'girls.html' || $hdir === 'pc/girls.html' || $hdir === 's/girls.html') && isset($gid) && (int)$gid > 0
+	&& defined('MEMBER_COOKIE_PREFIX')
+	&& (isset($_COOKIE[MEMBER_COOKIE_PREFIX . '_member_session']) || isset($_COOKIE[MEMBER_COOKIE_PREFIX . '_member_remember']))) {
+	$favBridge = '<script>window.MEMBER_FAVORITE_GIRLS_ID=' . (int)$gid . ';</script>'
+		. '<script src="./js/member_favorite.js?v=08e250de4a83" defer></script>';
+	$HpgCoder->Converted = str_replace('</body>', $favBridge . '</body>', $HpgCoder->Converted);
 }
 
 // 店長おすすめはトップだけ、既存の全変換後に一度だけ挿入する。

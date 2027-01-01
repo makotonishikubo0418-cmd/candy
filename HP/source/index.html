@@ -20,8 +20,8 @@
 	<meta property="og:site_name" content="鹿児島 デリヘル キャンディ">
 	<script defer src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
 	<script type="text/javascript" src="./js/amadare_webapp2.4.php"></script>
-	<script defer type="text/javascript" src="./js/common.js?v=4ea93bb"></script>
-	<script defer type="text/javascript" src="./js/candyTile.js?v=8878bb4"></script>
+	<script defer type="text/javascript" src="./js/common.js?v=20270102"></script>
+	<script defer type="text/javascript" src="./js/candyTile.js?v=20270102"></script>
 <!-- PC版女の子タイルデータ START -->
 	<script>
 	var gBox = [];
@@ -427,8 +427,8 @@
 			当サイトはアダルトな内容を含んでいます。<span class="spOnly"><br></span>18歳未満の方の閲覧はご遠慮下さい。
 		</div>
 		<div class="select">
-			<a href="javascript:void(0);" id="enter-pc" onclick="CookieWrite('candy', '1', 0); window.location.reload();" class="fade pcOnly"><span>ENTER</span>18歳以上の方</a>
-			<a href="javascript:void(0);" id="enter-sp" onclick="CookieWrite('candy', '1', 0); window.location.reload();" class="fade spOnly"><span>ENTER</span>18歳以上の方</a>
+			<a href="javascript:void(0);" id="enter-pc" onclick="candyEnter(); return false;" class="fade pcOnly"><span>ENTER</span>18歳以上の方</a>
+			<a href="javascript:void(0);" id="enter-sp" onclick="candyEnter(); return false;" class="fade spOnly"><span>ENTER</span>18歳以上の方</a>
 			<a href="https://www.google.co.jp" class="fade"><span>EXIT</span>18歳未満の方</a>
 		</div>
 		<div class="copy">COPYRIGHT (C) 2015 CAndy All RIGHTS RESERVED.</div>
@@ -533,9 +533,7 @@
 			<div class="mainImg pcOnly">
 				<div class="bg">
 					<div id="player">
-						<video muted="" loop="" playsinline="" autoplay="" width="100%">
-							<source type="video/mp4" src="movie/candyStyle.mp4">
-						</video>
+						<video muted="" loop="" playsinline="" preload="none" width="100%" data-src="movie/candyStyle.mp4"></video>
 					</div>
 				</div>
 				<img src="./imgHtml/topMainimgLogo.png" width="308" height="151" class="logo nolazy" alt="鹿児島 デリヘル キャンディ">
@@ -1749,12 +1747,45 @@
 <!-- PC版テンプレート END -->
 <!-- 初期表示制御 START（同一HTML・オーバーレイ表示のためUA判定なし） -->
 <script type="text/javascript">
-  if (CookieRead("candy") !== "") {
-		WAtoggle("-entrance");
-		var tmplate = new Array();
+	var tmplate;
+	// PC版女の子タイルの雛形を用意する（年齢確認の通過後のみ）
+	function candyPrepareTile() {
+		tmplate = new Array();
 		tmplate["A"] = getObj("boxAtemplate").cloneNode(true);
 		tmplate["B"] = getObj("boxBtemplate").cloneNode(true);
 		tmplate["C"] = getObj("boxCtemplate").cloneNode(true);
+	}
+	// トップ動画は年齢確認の通過後、PC表示のときだけ読み込む
+	function candyStartMainVideo() {
+		var video = document.querySelector("#player video[data-src]");
+		if (!video) { return; }
+		if (!window.matchMedia("(min-width: 769px)").matches) {
+			window.addEventListener("resize", candyStartMainVideo, false);
+			return;
+		}
+		window.removeEventListener("resize", candyStartMainVideo, false);
+		video.src = video.getAttribute("data-src");
+		video.removeAttribute("data-src");
+		var playing = video.play();
+		if (playing && playing["catch"]) { playing["catch"](function () {}); }
+	}
+	// 年齢確認のENTER（ページを再読み込みせずに閉じる）
+	function candyEnter() {
+		if (tmplate) { return; }
+		CookieWrite("candy", "1", 0);
+		candyPrepareTile();
+		if (typeof runTileInit === "function") { runTileInit(); }
+		if (window.jQuery) {
+			jQuery("#entrance").fadeOut(600);
+		} else {
+			WAtoggle("-entrance");
+		}
+		candyStartMainVideo();
+	}
+	if (CookieRead("candy") !== "") {
+		WAtoggle("-entrance");
+		candyPrepareTile();
+		window.addEventListener("load", candyStartMainVideo, false);
 	} else {
 		WAtoggle("+entrance");
 	}

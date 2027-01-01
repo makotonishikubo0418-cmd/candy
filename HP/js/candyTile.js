@@ -2,10 +2,13 @@
 var xBoxCount;
 var gBoxAtr=new Array();
 // 女の子写真を早く表示するため、window "load" ではなく DOM 準備完了時点でタイル表示（6～8秒遅れ対策）
+var tileInited=false;
 function runTileInit(){
+	if(tileInited){ return true; }
 	var el = getObj("tile");
 	if(!el || typeof gBox === "undefined" || typeof tmplate === "undefined"){ return false; }
 	if(!gBox.length){ return false; }
+	tileInited=true;
 	var w=parseInt(document.body.clientWidth);
 	if(w<=967){ w=967; }
 	xBoxCount=getXBoxCount();

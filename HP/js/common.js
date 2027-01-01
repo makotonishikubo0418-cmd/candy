@@ -10,14 +10,6 @@ $(function () {
 	if (matchMedia.matches) {
 		// 768px以下で行う処理（SP版）
 
-		// エントランスフェードアウト
-		$("#entrance #enter-pc, #entrance #enter-sp").click(function () {
-			$("body").css({ 'overflow': 'hidden' });
-			$("#index").css({ 'display': 'block' });
-			$("#entrance").fadeOut(600);
-			$("#news").fadeIn(600);
-		});
-
 		// news表示時のスクロール禁止
 		$("a.iframe").click(function () {
 			$("body").css({ 'overflow': 'hidden' });
@@ -48,15 +40,6 @@ $(function () {
 	} else {
 		// 768px以上で行う処理（PC版）
 		
-		// エントランスフェードアウト
-		$("#entrance #enter-pc, #entrance #enter-sp").click(function () {
-			$("body").css({ 'overflow': 'hidden' });
-			$("#index").css({ 'display': 'block' });
-			$("#entrance").fadeOut(600);
-			$("#news").fadeIn(600);
-			videoResize();
-		});
-
 		// ヘッダーメニューをheadNaviにコピー
 		if ($('.header .menu.pcOnly').length > 0 && $('#headNavi .menu').length === 0) {
 			var headerMenu = $('.header .menu.pcOnly').clone(true);

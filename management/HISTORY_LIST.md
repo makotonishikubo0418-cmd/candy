@@ -1,9 +1,11 @@
 # Candy 履歴一覧
 
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | トップページのENTER再読み込み・動画先読み・お気に入りSQLの修正 | [20270102_MODIFY_top-page-enter-reload.md](history/20270102_MODIFY_top-page-enter-reload.md) |
+| INVESTIGATE | トップページの表示遅延と再読み込み動作の原因調査 | [20270102_INVESTIGATE_top-page-speed-reload.md](history/20270102_INVESTIGATE_top-page-speed-reload.md) |
 | CREATE | 謹賀新年 2027｜鹿児島キャンディより新年のご挨拶：作成と公開 | [20270101_CREATE_blog-new-year-2027.md](history/20270101_CREATE_blog-new-year-2027.md) |
 | CREATE | 鹿児島のデリヘル求人はホテルのみでも働ける？自宅派遣が不安な女性へ♡：作成と公開 | [20261231_CREATE_blog-hotel-only-job.md](history/20261231_CREATE_blog-hotel-only-job.md) |
 | CREATE | 鹿児島のデリヘルは予算2万円で利用できる？ホテル代や追加料金も含めて解説！：作成と公開 | [20261230_CREATE_blog-budget-20000.md](history/20261230_CREATE_blog-budget-20000.md) |
