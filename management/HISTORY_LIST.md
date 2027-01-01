@@ -4,6 +4,7 @@ Updated: 2027-01-02
 
 | Type | Title | History |
 |---|---|---|
+| MODIFY | 公式サイトから amadare.me への接続をなくす | [20270102_MODIFY_remove-amadare-me-connection.md](history/20270102_MODIFY_remove-amadare-me-connection.md) |
 | MODIFY | 通常料金の表記を料金ページの金額に統一 | [20270102_MODIFY_regular-price-unification.md](history/20270102_MODIFY_regular-price-unification.md) |
 | MODIFY | トップページのENTER再読み込み・動画先読み・お気に入りSQLの修正 | [20270102_MODIFY_top-page-enter-reload.md](history/20270102_MODIFY_top-page-enter-reload.md) |
 | INVESTIGATE | トップページの表示遅延と再読み込み動作の原因調査 | [20270102_INVESTIGATE_top-page-speed-reload.md](history/20270102_INVESTIGATE_top-page-speed-reload.md) |

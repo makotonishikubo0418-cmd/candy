@@ -1,5 +1,7 @@
 # CANDY Code and Asset Structure
 
+Updated: 2027-01-02
+
 ## 1. Responsibility
 
 This is the canonical document for stable HP code and public-asset structure, dependencies, and change impact. The full file inventory and current counts are separated into `generated/CANDY_CODE_ASSET_INVENTORY.md`.
@@ -84,7 +86,7 @@ The local counterparts are under `HP/includefile/`. Public rendering wrappers us
 | `common.js` / `commonLite.js` | Common UI and responsive DOM operations | `window.matchMedia`, DOM IDs/classes, load, and scroll |
 | `amadareWebApp2.6.js` / `mdrwbpp2.4.js` | Image deferral, DOM helpers, and communication/storage/cookie helpers | XMLHttpRequest, DOM, localStorage, and Cookie |
 | `js/amadare_webapp2.4.php` | PHP delivery entry point loaded as JavaScript from source | Verify the response after PHP execution and server dependencies in the actual environment |
-| `amadareAccess.1.0.js` | Access and telephone measurement | location, referrer, fetch/image submission, and external communication |
+| `amadareAccess.1.0.js` | Reload when a page is restored by back/forward navigation; `amadareAcRec` is kept as an empty function for telephone-button `onClick` calls | `pageshow` event and location. No measurement, Cookie, or external communication |
 | `love2.js` | Favorites and related operations | jQuery AJAX, iframe, and DOM |
 | `candyTile.js` | Tile placement and resizing | DOM dimensions, resize, and dynamic elements |
 | `jquery.*` plugins | Modals, galleries, and related features | jQuery and matching CSS |
